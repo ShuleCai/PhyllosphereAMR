@@ -17,7 +17,7 @@ project_metadata <- read.csv("data/Metadata_metagenome.csv")
 acc_tpm <- read.csv("data/ARG_carrying_contig_TPM.csv")
 
 # Read ARG and MGE carrying contigs
-amcc_names <- read.csv("data/ARG_and_MGE_co-carrying_contig_names.csv")
+amcc_names <- read.csv("data/ARG_and_MGE_carrying_contig.csv")
 
 # Filter samples for agricultural environments
 sample_agriculture <- (project_metadata %>% filter(Agricultural == "Agricultural"))$Sample
@@ -30,7 +30,7 @@ acc_agri_union_tpm <- data.frame(contig_name=acc_tpm$Contig,
   mutate(random_color = ifelse(with_MGE, "#ef8b70","#fae2ae"),
          Genus_plot = paste0(Family, "_", 1:nrow(acc_tpm)),
          abun_avg_sqrt = abun_avg) %>% 
-  filter(!is.na(Order) & abun_avg > 0)
+  filter(Kingdom=="Bacteria" & !is.na(Order) & abun_avg > 0)
 
 # Generate a treemap visualization
 pdf("figures/Fig2a.pdf", family="ArialMT", width=8, height = 3)
@@ -51,4 +51,3 @@ treemap(acc_agri_union_tpm,
         lowerbound.cex.labels = 0,
         border.lwds = 0.5)
 dev.off()
-

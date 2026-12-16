@@ -17,7 +17,7 @@ project_metadata <- read.csv("data/Metadata_metagenome.csv")
 acc_tpm <- read.csv("data/ARG_carrying_contig_TPM.csv")
 
 # Read ARG and MGE carrying contigs
-amcc_names <- read.csv("data/ARG_and_MGE_co-carrying_contig_names.csv")
+amcc_names <- read.csv("data/ARG_and_MGE_carrying_contig.csv")
 
 # Filter samples for non-agricultural environments
 sample_non_agriculture <- (project_metadata %>% filter(Agricultural == "Non-agricultural"))$Sample

@@ -7,7 +7,7 @@ library(metacoder)
 library(tidyr)
 
 # Read ARG carrying contig (ACC) taxonomy data and exclude the 'Strain' column
-acc_tax <- read.csv("data/ARG_carrying_contig_taxonomy.csv") %>% select(-Strain)
+acc_tax <- read.csv("data/ARG_carrying_contig_taxonomy.csv") %>% select(-Strain) %>% filter(Kingdom != "Eukaryota")
 
 # Read project metadata
 project_metadata <- read.csv("data/Metadata_metagenome.csv")
@@ -26,7 +26,7 @@ acc_tax$Species <- ifelse(is.na(acc_tax$Species), NA, paste0("s__", acc_tax$Spec
 
 # Concatenate taxonomy columns into a single string
 tmp_dat <- acc_tax %>% 
-  unite("taxonomy", 2:ncol(acc_tax), sep = ";",
+  unite("taxonomy", Kingdom:Species, sep = ";",
         na.rm = TRUE, remove = FALSE) %>% 
   dplyr::select(contig_name, taxonomy)
 
@@ -37,7 +37,7 @@ dat2 <- left_join(tmp_dat, acc_tpm, by = c("contig_name" = "Contig"))
 groups <- project_metadata %>% mutate(Type = get("Agricultural")) 
 
 # Filter data to include only relevant samples
-otu_filter <- dat2 %>% dplyr::select(taxonomy, all_of(groups$Sample))
+otu_filter <- dat2 %>% dplyr::select(contig_name, taxonomy, all_of(groups$Sample))
 
 # Parse taxonomy data into a hierarchical structure
 myobj <- parse_tax_data(otu_filter,
@@ -55,10 +55,9 @@ myobj <- metacoder::filter_taxa(myobj, taxon_names == "Bacteria", subtaxa = TRUE
 has_no_reads <- rowSums(myobj$data$tax_data[, groups$Sample]) == 0
 myobj_d_tax <- metacoder::filter_obs(myobj, "tax_data", !has_no_reads, drop_taxa = T)
 
-# Further filter taxa to include only those with valid names
+# Keep bacterial taxa from kingdom to genus
 obj_o <- myobj_d_tax %>%
-  metacoder::filter_taxa(grepl(pattern = "^[a-zA-Z]+$", taxon_names)) %>%
-  metacoder::filter_taxa(taxon_ranks == "g", supertaxa = TRUE)
+  metacoder::filter_taxa(taxon_ranks %in% c("k", "p", "c", "o", "f", "g"))
 
 # Calculate taxon abundance for each group
 obj_o$data$tax_abund <- calc_taxon_abund(obj_o, "tax_data",
@@ -88,22 +87,27 @@ obj_o$data$diff_table <- compare_groups(obj_o,
 # Adjust p-values for multiple comparisons
 obj_o <- mutate_obs(obj_o, "diff_table", wilcox_p_value_adj = p.adjust(wilcox_p_value, method = "BH"))
 
-# Set insignificant log2 mean ratios to zero
-obj_o$data$diff_table$log2_mean_ratio[obj_o$data$diff_table$wilcox_p_value_adj > 0.05] <- 0
+# Limit the color scale and set insignificant log2 median ratios to zero
+obj_o$data$diff_table$display_median_ratio <- pmax(-3, pmin(3, obj_o$data$diff_table$log2_median_ratio))
+obj_o$data$diff_table$display_median_ratio[obj_o$data$diff_table$wilcox_p_value_adj > 0.05] <- 0
 
 # Generate a heat tree visualization
 set.seed(5)
 ROW_COLOR = "#d79e2e"
 COL_COLOR = "#c47673"
-heat_tree_matrix(obj_o,
+options(device = function(...) grDevices::pdf(file = NULL, ...))
+p <- heat_tree_matrix(obj_o,
                  data = "diff_table",
                  node_size = n_obs,
                  node_size_range = c(0.018, 0.04),
-                 node_color = log2_median_ratio,
+                 margin_size = c(0.10, 0.10, 0.10, 0.10),
+                 node_label_size_range = c(0.012, 0.022),
+                 repel_force = 20, repel_iter = 10000,
+                 node_color = display_median_ratio,
                  node_color_trans = "linear",
                  node_color_interval = c(-3, 3),
                  edge_color_interval = c(-3, 3),
-                 node_size_axis_label = "Number of OTUs",
+                 node_size_axis_label = "Number of contigs",
                  node_color_axis_label = "Log2 ratio",
                  node_color_range = c(COL_COLOR, "#DDDDDD", ROW_COLOR),
                  row_label_color = ROW_COLOR,

@@ -27,15 +27,16 @@ gene_cluster_nr_df <- gene_cluster_df %>% select(source) %>%
   left_join(acc_tax %>% select(contig_name, Species), by = c("source" = "contig_name")) %>% unique()
 
 gene_cluster_nr_prop_df <- gene_cluster_nr_df %>% left_join(acc_tpm, by = c("source" = "Contig")) %>%
-  mutate(total_abun_agri = rowSums(across(sample_agriculture), na.rm = TRUE)) %>% 
+  mutate(total_abun_agri = rowSums(across(all_of(sample_agriculture)), na.rm = TRUE)) %>% 
   mutate(mean_abun_agri = total_abun_agri / length(sample_agriculture), .groups = "drop") %>% 
-  mutate(total_abun_non_agri = rowSums(across(sample_non_agriculture), na.rm = TRUE)) %>%
+  mutate(total_abun_non_agri = rowSums(across(all_of(sample_non_agriculture)), na.rm = TRUE)) %>%
   mutate(mean_abun_non_agri = total_abun_non_agri / length(sample_non_agriculture), .groups = "drop") %>% 
   mutate(agri_prop = mean_abun_agri / (mean_abun_agri + mean_abun_non_agri)) %>% 
   mutate(non_agri_prop = mean_abun_non_agri / (mean_abun_non_agri + mean_abun_agri)) %>% 
   relocate(c("agri_prop", "non_agri_prop"), .after = Species) %>% 
   select(1:4)
 
+dir.create("figures/Fig2j", showWarnings = FALSE)
 for(i in 1:nrow(gene_cluster_nr_prop_df)) {
   tmp_df <- data.frame(
     category = c("agri", "non_agri"),
@@ -47,5 +48,5 @@ for(i in 1:nrow(gene_cluster_nr_prop_df)) {
     scale_fill_manual(values = c("agri" = "#e5d190", "non_agri" = "#c53a32")) +
     theme_void() +
     ggtitle(paste0(gene_cluster_nr_prop_df[i,]$source))
-  ggsave(p, filename = paste0("figures/Fig2j/", gene_cluster_nr_prop_df[i,]$source, ".pdf"), family = "ArialMT", width=10)
+  ggsave(p, filename = paste0("figures/Fig2j/", gene_cluster_nr_prop_df[i,]$source, ".pdf"), family = "ArialMT", width=10, height=7)
 }
