@@ -1,9 +1,4 @@
 contig_name,Kingdom,Phylum,Class,Order,Family,Genus,Species,Strain
-"k119_205519_length_1160_cov_3.0000",NA,NA,NA,NA,NA,NA,NA,NA
-"k119_72590_length_14872_cov_77.6102",NA,NA,NA,NA,NA,NA,NA,NA
-"k119_4711_length_14759_cov_9.9126",NA,NA,NA,NA,NA,NA,NA,NA
-"k119_182670_length_4070_cov_6.0000",NA,NA,NA,NA,NA,NA,NA,NA
-"k119_108088_length_13959_cov_36.0000",NA,NA,NA,NA,NA,NA,NA,NA
 "k141_28772_length_16957_cov_8.4275","Bacteria","Pseudomonadota","Gammaproteobacteria","Burkholderiales","Burkholderiaceae_C","Paracidovorax","Paracidovorax avenae",NA
 "k141_3049_length_57849_cov_7.9992","Bacteria","Pseudomonadota","Gammaproteobacteria","Pseudomonadales","Moraxellaceae","Acinetobacter","Acinetobacter pittii",NA
 "k141_9241_length_46454_cov_8.0000","Bacteria",NA,NA,NA,NA,NA,NA,NA
@@ -23,8 +18,6 @@ contig_name,Kingdom,Phylum,Class,Order,Family,Genus,Species,Strain
 "k141_49527_length_6768_cov_8.0000","Bacteria",NA,NA,NA,NA,NA,NA,NA
 "k141_54574_length_5140_cov_3.9814","Bacteria","Pseudomonadota","Gammaproteobacteria","Enterobacterales","Enterobacteriaceae","Erwinia","Erwinia aphidicola",NA
 "k141_26496_length_2819_cov_5.0000","Bacteria","Pseudomonadota","Gammaproteobacteria","Enterobacterales","Enterobacteriaceae","Erwinia","Erwinia aphidicola",NA
-"k141_19683_length_4141_cov_47.3533",NA,NA,NA,NA,NA,NA,NA,NA
-"k141_55558_length_4378_cov_60.0392",NA,NA,NA,NA,NA,NA,NA,NA
 "k141_171459_length_485892_cov_159.0142","Bacteria","Pseudomonadota","Gammaproteobacteria","Xanthomonadales","Xanthomonadaceae","Xanthomonas","Xanthomonas euvesicatoria",NA
 "k141_14701_length_357976_cov_90.1148","Bacteria","Pseudomonadota","Gammaproteobacteria","Enterobacterales","Enterobacteriaceae","Dickeya","Dickeya fangzhongdai",NA
 "k141_307809_length_257185_cov_77.0105","Bacteria","Pseudomonadota","Gammaproteobacteria","Enterobacterales","Enterobacteriaceae","Dickeya","Dickeya fangzhongdai",NA
@@ -75,9 +68,6 @@ contig_name,Kingdom,Phylum,Class,Order,Family,Genus,Species,Strain
 "k141_158557_length_4616_cov_37.0000","Bacteria",NA,NA,NA,NA,NA,NA,NA
 "k141_134325_length_3381_cov_12.0000","Bacteria",NA,NA,NA,NA,NA,NA,NA
 "k141_317670_length_2091_cov_8.0000","Bacteria","Pseudomonadota","Alphaproteobacteria","Rhizobiales","Devosiaceae","Devosia",NA,NA
-"k141_456537_length_1973_cov_15.0000",NA,NA,NA,NA,NA,NA,NA,NA
-"k141_162893_length_1247_cov_74.0000",NA,NA,NA,NA,NA,NA,NA,NA
-"k141_290838_length_1194_cov_3.0000",NA,NA,NA,NA,NA,NA,NA,NA
 "k141_112717_length_486218_cov_47.4594","Bacteria","Pseudomonadota","Gammaproteobacteria","Xanthomonadales","Xanthomonadaceae","Xanthomonas","Xanthomonas euvesicatoria",NA
 "k141_97398_length_369138_cov_47.8560","Bacteria","Pseudomonadota","Gammaproteobacteria","Enterobacterales","Enterobacteriaceae","Enterobacter","Enterobacter hormaechei_C",NA
 "k141_54959_length_361110_cov_387.5096","Bacteria","Pseudomonadota","Gammaproteobacteria","Pseudomonadales","Pseudomonadaceae","Aquipseudomonas","Aquipseudomonas lijiangensis",NA
@@ -119,7 +109,6 @@ contig_name,Kingdom,Phylum,Class,Order,Family,Genus,Species,Strain
 "k141_3138_length_7436_cov_141.2939","Bacteria","Pseudomonadota","Gammaproteobacteria","Burkholderiales","Burkholderiaceae_C",NA,NA,NA
 "k141_35377_length_7178_cov_36.6484","Bacteria","Pseudomonadota","Gammaproteobacteria","Pseudomonadales","Pseudomonadaceae","Aquipseudomonas","Aquipseudomonas fulva_B",NA
 "k141_11500_length_6867_cov_27.1488","Bacteria",NA,NA,NA,NA,NA,NA,NA
-"k141_49596_length_6544_cov_52.0592",NA,NA,NA,NA,NA,NA,NA,NA
 "k141_179847_length_6183_cov_25.1854","Bacteria",NA,NA,NA,NA,NA,NA,NA
 "k141_75028_length_5827_cov_213.9756","Bacteria","Pseudomonadota","Gammaproteobacteria","Pseudomonadales","Pseudomonadaceae","Aquipseudomonas","Aquipseudomonas fulva_B",NA
 "k141_74760_length_5687_cov_8.0000","Bacteria","Pseudomonadota","Gammaproteobacteria","Enterobacterales","Enterobacteriaceae","Pantoea",NA,NA
@@ -129,14 +118,10 @@ contig_name,Kingdom,Phylum,Class,Order,Family,Genus,Species,Strain
 "k141_82995_length_3962_cov_6.0414","Bacteria","Pseudomonadota","Gammaproteobacteria","Burkholderiales","Burkholderiaceae_C","Paracidovorax",NA,NA
 "k141_53487_length_2487_cov_7.0000","Bacteria","Pseudomonadota","Gammaproteobacteria","Enterobacterales","Enterobacteriaceae","Pantoea",NA,NA
 "k141_180962_length_2327_cov_20.0000","Bacteria","Pseudomonadota","Gammaproteobacteria","Xanthomonadales","Xanthomonadaceae","Stenotrophomonas","Stenotrophomonas sp023423675",NA
-"k141_33872_length_1735_cov_4.0000",NA,NA,NA,NA,NA,NA,NA,NA
-"k141_117615_length_1188_cov_5.0000",NA,NA,NA,NA,NA,NA,NA,NA
 "k141_126078_length_510633_cov_461.1299","Bacteria",NA,NA,NA,NA,NA,NA,NA
 "k141_88921_length_168969_cov_178.9217","Bacteria","Pseudomonadota","Gammaproteobacteria","Xanthomonadales","Xanthomonadaceae","Xanthomonas","Xanthomonas euvesicatoria",NA
 "k141_70436_length_13874_cov_47.5034","Bacteria","Pseudomonadota","Gammaproteobacteria","Burkholderiales","Burkholderiaceae","Burkholderia",NA,NA
 "k141_50171_length_11920_cov_107.2036","Bacteria","Pseudomonadota","Gammaproteobacteria","Pseudomonadales","Pseudomonadaceae","Aquipseudomonas","Aquipseudomonas lijiangensis",NA
-"k141_46458_length_1595_cov_26.8680",NA,NA,NA,NA,NA,NA,NA,NA
-"k141_77482_length_1136_cov_5.0000",NA,NA,NA,NA,NA,NA,NA,NA
 "k141_41906_length_222488_cov_1145.4942","Bacteria","Pseudomonadota","Gammaproteobacteria","Xanthomonadales","Xanthomonadaceae","Xanthomonas","Xanthomonas euvesicatoria",NA
 "k141_23131_length_62731_cov_67.4147","Bacteria","Pseudomonadota","Gammaproteobacteria","Pseudomonadales","Pseudomonadaceae","Aquipseudomonas","Aquipseudomonas lijiangensis",NA
 "k141_19754_length_37753_cov_87.7921","Bacteria","Pseudomonadota","Gammaproteobacteria","Pseudomonadales","Pseudomonadaceae","Aquipseudomonas","Aquipseudomonas lijiangensis",NA
@@ -144,7 +129,6 @@ contig_name,Kingdom,Phylum,Class,Order,Family,Genus,Species,Strain
 "k141_39884_length_16837_cov_34.3892","Bacteria","Pseudomonadota","Gammaproteobacteria","Pseudomonadales","Pseudomonadaceae","Aquipseudomonas","Aquipseudomonas lijiangensis",NA
 "k141_46083_length_10097_cov_55.9224","Bacteria","Pseudomonadota","Gammaproteobacteria","Pseudomonadales","Pseudomonadaceae","Aquipseudomonas","Aquipseudomonas lijiangensis",NA
 "k141_10523_length_5099_cov_10.0000","Bacteria","Pseudomonadota","Gammaproteobacteria","Pseudomonadales","Pseudomonadaceae","Aquipseudomonas","Aquipseudomonas fulva_B",NA
-"k141_31162_length_1413_cov_4.0000",NA,NA,NA,NA,NA,NA,NA,NA
 "k141_72475_length_1212189_cov_132.1259","Bacteria","Bacillota","Bacilli","Paenibacillales","Paenibacillaceae","Saccharibacillus","Saccharibacillus brassicae",NA
 "k141_29701_length_800413_cov_160.0087","Bacteria","Pseudomonadota","Gammaproteobacteria","Enterobacterales","Enterobacteriaceae","Erwinia","Erwinia sp050410775",NA
 "k141_38984_length_308029_cov_380.9585","Bacteria","Pseudomonadota","Gammaproteobacteria","Pseudomonadales","Pseudomonadaceae","Aquipseudomonas","Aquipseudomonas lijiangensis",NA
@@ -163,12 +147,8 @@ contig_name,Kingdom,Phylum,Class,Order,Family,Genus,Species,Strain
 "k141_7217_length_17545_cov_144.2997","Bacteria","Pseudomonadota","Gammaproteobacteria","Xanthomonadales","Xanthomonadaceae","Stenotrophomonas","Stenotrophomonas bentonitica_A",NA
 "k141_248420_length_16878_cov_228.0870","Bacteria","Pseudomonadota","Gammaproteobacteria","Pseudomonadales","Pseudomonadaceae","Aquipseudomonas","Aquipseudomonas sp003253735",NA
 "k141_117769_length_4422_cov_11.0000","Bacteria","Pseudomonadota","Gammaproteobacteria","Burkholderiales","Burkholderiaceae_C","Paracidovorax","Paracidovorax avenae",NA
-"k141_44047_length_4324_cov_4.0000",NA,NA,NA,NA,NA,NA,NA,NA
 "k141_184682_length_4117_cov_336.0428","Bacteria","Pseudomonadota","Gammaproteobacteria","Pseudomonadales","Pseudomonadaceae","Aquipseudomonas","Aquipseudomonas fulva_B",NA
 "k141_236979_length_3863_cov_6.0000","Bacteria","Bacteroidota","Bacteroidia","Sphingobacteriales","Sphingobacteriaceae","Sphingobacterium","Sphingobacterium oryzagri",NA
-"k141_249355_length_1629_cov_12.0000",NA,NA,NA,NA,NA,NA,NA,NA
-"k141_140994_length_1364_cov_245.5871",NA,NA,NA,NA,NA,NA,NA,NA
-"k141_49099_length_1105_cov_24.7251",NA,NA,NA,NA,NA,NA,NA,NA
 "k141_47564_length_308029_cov_185.6201","Bacteria","Pseudomonadota","Gammaproteobacteria","Pseudomonadales","Pseudomonadaceae","Aquipseudomonas","Aquipseudomonas lijiangensis",NA
 "k141_7742_length_222176_cov_609.8738","Bacteria","Pseudomonadota","Gammaproteobacteria","Xanthomonadales","Xanthomonadaceae","Xanthomonas","Xanthomonas euvesicatoria",NA
 "k141_63164_length_118053_cov_193.0909","Bacteria","Pseudomonadota","Gammaproteobacteria",NA,NA,NA,NA,NA
@@ -187,14 +167,11 @@ contig_name,Kingdom,Phylum,Class,Order,Family,Genus,Species,Strain
 "k141_144751_length_10215_cov_107.5782","Bacteria","Pseudomonadota","Gammaproteobacteria","Xanthomonadales","Xanthomonadaceae","Xanthomonas","Xanthomonas arboricola",NA
 "k141_192965_length_8699_cov_163.8218","Bacteria","Pseudomonadota","Gammaproteobacteria","Pseudomonadales","Pseudomonadaceae","Aquipseudomonas","Aquipseudomonas lijiangensis",NA
 "k141_2562_length_6367_cov_9.0000","Bacteria",NA,NA,NA,NA,NA,NA,NA
-"k141_382272_length_1815_cov_296.3047",NA,NA,NA,NA,NA,NA,NA,NA
 "k141_30450_length_662404_cov_832.5512","Bacteria","Pseudomonadota","Gammaproteobacteria","Xanthomonadales","Xanthomonadaceae","Xanthomonas","Xanthomonas euvesicatoria",NA
 "k141_8710_length_9498_cov_13.0000","Bacteria","Pseudomonadota","Gammaproteobacteria","Pseudomonadales","Pseudomonadaceae","Chryseomonas",NA,NA
 "k141_21086_length_7906_cov_236.0000","Bacteria","Pseudomonadota","Gammaproteobacteria","Pseudomonadales","Pseudomonadaceae","Chryseomonas",NA,NA
 "k141_295438_length_69921_cov_202.0000","Bacteria","Pseudomonadota","Gammaproteobacteria","Xanthomonadales","Xanthomonadaceae","Xanthomonas","Xanthomonas euvesicatoria",NA
 "k141_6487_length_13209_cov_38.1411","Bacteria","Pseudomonadota","Gammaproteobacteria","Burkholderiales","Burkholderiaceae","Burkholderia",NA,NA
-"k141_162716_length_1441_cov_4.0000",NA,NA,NA,NA,NA,NA,NA,NA
-"k141_426792_length_1432_cov_7.0000",NA,NA,NA,NA,NA,NA,NA,NA
 "k141_84808_length_114730_cov_37.7499","Bacteria","Pseudomonadota","Alphaproteobacteria","Sphingomonadales","Sphingomonadaceae","Sphingobium","Sphingobium limneticum",NA
 "k141_199426_length_90981_cov_75.2029","Bacteria","Pseudomonadota","Gammaproteobacteria","Pseudomonadales","Pseudomonadaceae","Aquipseudomonas","Aquipseudomonas fulva_B",NA
 "k141_87381_length_70893_cov_52.8464","Bacteria","Pseudomonadota","Gammaproteobacteria","Pseudomonadales","Pseudomonadaceae","Aquipseudomonas","Aquipseudomonas fulva_B",NA
@@ -227,7 +204,6 @@ contig_name,Kingdom,Phylum,Class,Order,Family,Genus,Species,Strain
 "k141_61251_length_3231_cov_10.0000","Bacteria","Pseudomonadota","Alphaproteobacteria","Rhizobiales","Beijerinckiaceae","Methylobacterium","Methylobacterium radiodurans",NA
 "k141_280475_length_3223_cov_16.1619","Bacteria","Pseudomonadota","Gammaproteobacteria","Burkholderiales","Burkholderiaceae_C","Paracidovorax","Paracidovorax citrulli",NA
 "k141_78665_length_2262_cov_7.0000","Bacteria","Actinomycetota","Actinomycetes","Actinomycetales","Microbacteriaceae","Microbacterium","Microbacterium galbinum",NA
-"k141_105103_length_1728_cov_14.0000",NA,NA,NA,NA,NA,NA,NA,NA
 "k141_136750_length_369755_cov_336.6477","Bacteria","Pseudomonadota","Gammaproteobacteria","Xanthomonadales","Xanthomonadaceae","Xanthomonas","Xanthomonas euvesicatoria",NA
 "k141_369007_length_121435_cov_39.8220","Bacteria","Pseudomonadota","Gammaproteobacteria","Pseudomonadales","Pseudomonadaceae","Aquipseudomonas",NA,NA
 "k141_65801_length_80877_cov_47.7534","Bacteria","Pseudomonadota","Gammaproteobacteria","Pseudomonadales","Pseudomonadaceae","Aquipseudomonas",NA,NA
@@ -240,7 +216,6 @@ contig_name,Kingdom,Phylum,Class,Order,Family,Genus,Species,Strain
 "k141_287966_length_6029_cov_71.8808","Bacteria","Pseudomonadota","Gammaproteobacteria","Pseudomonadales","Pseudomonadaceae","Aquipseudomonas","Aquipseudomonas lijiangensis",NA
 "k141_380491_length_3024_cov_9.9799","Bacteria","Pseudomonadota","Gammaproteobacteria","Burkholderiales","Burkholderiaceae_C","Acidovorax","Acidovorax sp002176815",NA
 "k141_204011_length_2675_cov_90.0000","Bacteria","Pseudomonadota","Alphaproteobacteria","Rhizobiales","Rhizobiaceae","Rhizobium","Rhizobium tumorigenes",NA
-"k141_302909_length_1088_cov_134.0000",NA,NA,NA,NA,NA,NA,NA,NA
 "k141_46327_length_712263_cov_23.4648","Bacteria","Pseudomonadota","Gammaproteobacteria","Enterobacterales","Enterobacteriaceae","Klebsiella","Klebsiella pneumoniae",NA
 "k141_217785_length_447773_cov_29.7030","Bacteria","Pseudomonadota","Gammaproteobacteria","Enterobacterales","Enterobacteriaceae","Pantoea",NA,NA
 "k141_97155_length_410217_cov_23.8552","Bacteria","Pseudomonadota","Gammaproteobacteria","Enterobacterales","Enterobacteriaceae","Klebsiella","Klebsiella pneumoniae",NA
@@ -274,8 +249,6 @@ contig_name,Kingdom,Phylum,Class,Order,Family,Genus,Species,Strain
 "k141_62406_length_3698_cov_5.0000","Bacteria","Pseudomonadota","Gammaproteobacteria","Enterobacterales","Enterobacteriaceae",NA,NA,NA
 "k141_206221_length_3235_cov_3.0000","Bacteria","Pseudomonadota","Gammaproteobacteria","Enterobacterales","Enterobacteriaceae",NA,NA,NA
 "k141_213742_length_3038_cov_4.0000","Bacteria","Pseudomonadota","Gammaproteobacteria","Enterobacterales","Enterobacteriaceae",NA,NA,NA
-"k141_180360_length_1938_cov_6.0000",NA,NA,NA,NA,NA,NA,NA,NA
-"k141_49136_length_1797_cov_7.6914",NA,NA,NA,NA,NA,NA,NA,NA
 "k141_103398_length_412365_cov_1601.8503","Bacteria","Pseudomonadota","Gammaproteobacteria","Xanthomonadales","Xanthomonadaceae","Xanthomonas","Xanthomonas euvesicatoria",NA
 "k141_79004_length_10023_cov_53.9974","Bacteria","Pseudomonadota","Gammaproteobacteria","Burkholderiales","Burkholderiaceae_C","Paracidovorax","Paracidovorax sp028473645",NA
 "k141_273471_length_9543_cov_51.1569","Bacteria","Pseudomonadota","Gammaproteobacteria","Pseudomonadales","Pseudomonadaceae","Aquipseudomonas","Aquipseudomonas lijiangensis",NA
@@ -287,7 +260,6 @@ contig_name,Kingdom,Phylum,Class,Order,Family,Genus,Species,Strain
 "k141_152397_length_3072_cov_41.7929","Bacteria","Pseudomonadota","Gammaproteobacteria","Pseudomonadales","Pseudomonadaceae","Aquipseudomonas","Aquipseudomonas lijiangensis",NA
 "k141_110990_length_2707_cov_11.0312","Bacteria","Pseudomonadota","Alphaproteobacteria","Rhizobiales","Rhizobiaceae","Rhizobium","Rhizobium sp018987265",NA
 "k141_272646_length_2102_cov_9.8118","Bacteria","Pseudomonadota","Gammaproteobacteria","Burkholderiales","Burkholderiaceae_C","Paracidovorax",NA,NA
-"k141_176798_length_1939_cov_9.0000",NA,NA,NA,NA,NA,NA,NA,NA
 "k141_13763_length_709523_cov_42.4402","Bacteria","Pseudomonadota","Gammaproteobacteria","Pseudomonadales","Pseudomonadaceae","Aquipseudomonas","Aquipseudomonas lijiangensis",NA
 "k141_63799_length_662755_cov_768.5848","Bacteria","Pseudomonadota","Gammaproteobacteria","Xanthomonadales","Xanthomonadaceae","Xanthomonas","Xanthomonas euvesicatoria",NA
 "k141_275946_length_612751_cov_1087.1370","Bacteria","Pseudomonadota","Gammaproteobacteria","Xanthomonadales","Xanthomonadaceae","Stenotrophomonas","Stenotrophomonas maltophilia_L",NA
@@ -300,7 +272,6 @@ contig_name,Kingdom,Phylum,Class,Order,Family,Genus,Species,Strain
 "k141_236054_length_18047_cov_10.0000","Bacteria","Pseudomonadota","Gammaproteobacteria","Burkholderiales","Burkholderiaceae_C","Paracidovorax","Paracidovorax sp028473645",NA
 "k141_294259_length_7654_cov_15.7700","Bacteria","Pseudomonadota","Alphaproteobacteria","Rhizobiales","Rhizobiaceae","Agrobacterium",NA,NA
 "k141_211953_length_5761_cov_7.0000","Bacteria","Pseudomonadota","Gammaproteobacteria","Enterobacterales","Enterobacteriaceae","Kosakonia","Kosakonia cowanii",NA
-"k141_128269_length_5416_cov_11.9754",NA,NA,NA,NA,NA,NA,NA,NA
 "k141_228091_length_3369_cov_5.0000","Bacteria","Pseudomonadota","Gammaproteobacteria","Enterobacterales","Enterobacteriaceae","Kosakonia",NA,NA
 "k141_172133_length_2898_cov_4.0000","Bacteria","Pseudomonadota","Gammaproteobacteria","Enterobacterales","Enterobacteriaceae","Kosakonia","Kosakonia cowanii",NA
 "k141_171620_length_2040_cov_4.0000","Bacteria","Pseudomonadota","Gammaproteobacteria","Enterobacterales","Enterobacteriaceae","Kosakonia","Kosakonia cowanii",NA
@@ -317,24 +288,18 @@ contig_name,Kingdom,Phylum,Class,Order,Family,Genus,Species,Strain
 "k131_173852_length_7401_cov_10.0000","Bacteria",NA,NA,NA,NA,NA,NA,NA
 "k131_198416_length_8482_cov_17.0020","Bacteria",NA,NA,NA,NA,NA,NA,NA
 "k131_251755_length_6154_cov_9.0000","Bacteria",NA,NA,NA,NA,NA,NA,NA
-"k131_183637_length_1866_cov_5.0000",NA,NA,NA,NA,NA,NA,NA,NA
 "k131_64240_length_8385_cov_19.0000","Bacteria",NA,NA,NA,NA,NA,NA,NA
 "k131_19054_length_6323_cov_10.0000","Bacteria",NA,NA,NA,NA,NA,NA,NA
 "k131_13571_length_2985_cov_9.0000","Bacteria",NA,NA,NA,NA,NA,NA,NA
 "k127_144089_length_8478_cov_17.0020","Bacteria",NA,NA,NA,NA,NA,NA,NA
 "k127_225451_length_5568_cov_11.0000","Bacteria",NA,NA,NA,NA,NA,NA,NA
 "k127_39274_length_2467_cov_8.0000","Bacteria",NA,NA,NA,NA,NA,NA,NA
-"k131_56989_length_1353_cov_4.0000",NA,NA,NA,NA,NA,NA,NA,NA
-"k131_53673_length_1309_cov_4.0000",NA,NA,NA,NA,NA,NA,NA,NA
 "k131_20044_length_13466_cov_13.0000","Bacteria","Pseudomonadota","Gammaproteobacteria","Pseudomonadales","Halomonadaceae","Kushneria","Kushneria konosiri",NA
 "k131_128963_length_8482_cov_28.9598","Bacteria",NA,NA,NA,NA,NA,NA,NA
 "k131_157678_length_4859_cov_17.0000","Bacteria",NA,NA,NA,NA,NA,NA,NA
 "k131_45059_length_3989_cov_7.0000","Bacteria","Pseudomonadota","Alphaproteobacteria","Rhodobacterales","Rhodobacteraceae","Paracoccus","Paracoccus methylovorus",NA
-"k131_124209_length_3191_cov_12.0000",NA,NA,NA,NA,NA,NA,NA,NA
-"k131_146206_length_1139_cov_4.0000",NA,NA,NA,NA,NA,NA,NA,NA
 "k131_188631_length_8482_cov_20.9738","Bacteria",NA,NA,NA,NA,NA,NA,NA
 "k131_99146_length_5118_cov_14.0000","Bacteria",NA,NA,NA,NA,NA,NA,NA
-"k131_48311_length_2904_cov_10.0000",NA,NA,NA,NA,NA,NA,NA,NA
 "k119_12855_length_37924_cov_20.7407","Bacteria","Pseudomonadota","Gammaproteobacteria","Pseudomonadales","Pseudomonadaceae","Aquipseudomonas","Aquipseudomonas sp001642705",NA
 "k119_76123_length_21794_cov_19.8331","Bacteria","Pseudomonadota","Gammaproteobacteria","Pseudomonadales","Pseudomonadaceae","Aquipseudomonas","Aquipseudomonas sp001642705",NA
 "k119_51279_length_17405_cov_22.9745","Bacteria","Pseudomonadota","Gammaproteobacteria","Pseudomonadales","Pseudomonadaceae","Aquipseudomonas","Aquipseudomonas sp001642705",NA
@@ -348,7 +313,6 @@ contig_name,Kingdom,Phylum,Class,Order,Family,Genus,Species,Strain
 "k119_11971_length_5161_cov_7.0000","Bacteria",NA,NA,NA,NA,NA,NA,NA
 "k119_192076_length_3024_cov_5.0000","Bacteria","Pseudomonadota","Gammaproteobacteria","Pseudomonadales","Pseudomonadaceae","Aquipseudomonas","Aquipseudomonas sp000282275",NA
 "k119_112598_length_2184_cov_4.0000","Bacteria","Pseudomonadota","Gammaproteobacteria","Enterobacterales","Enterobacteriaceae","Pantoea","Pantoea floridensis",NA
-"k119_96524_length_1983_cov_5.0000",NA,NA,NA,NA,NA,NA,NA,NA
 "k119_19148_length_164763_cov_23.0000","Bacteria",NA,NA,NA,NA,NA,NA,NA
 "k119_11911_length_97826_cov_21.9957","Bacteria",NA,NA,NA,NA,NA,NA,NA
 "k119_59268_length_57087_cov_22.9923","Bacteria",NA,NA,NA,NA,NA,NA,NA
@@ -370,44 +334,29 @@ contig_name,Kingdom,Phylum,Class,Order,Family,Genus,Species,Strain
 "k119_177761_length_7526_cov_6.0000","Bacteria","Bacillota","Bacilli","Thermoactinomycetales","Thermoactinomycetaceae",NA,NA,NA
 "k119_149874_length_5669_cov_10.9550","Bacteria",NA,NA,NA,NA,NA,NA,NA
 "k119_142226_length_2783_cov_5.0000","Bacteria","Bacillota","Bacilli",NA,NA,NA,NA,NA
-"k119_149129_length_1853_cov_4.0000",NA,NA,NA,NA,NA,NA,NA,NA
 "k119_56154_length_30780_cov_10.0000","Bacteria","Pseudomonadota","Gammaproteobacteria","Enterobacterales","Enterobacteriaceae","Pantoea","Pantoea eucalypti",NA
 "k119_78222_length_8332_cov_8.0000","Bacteria","Pseudomonadota","Gammaproteobacteria","Enterobacterales","Enterobacteriaceae","Pantoea","Pantoea eucalypti",NA
-"k119_73882_length_4279_cov_7.9529",NA,NA,NA,NA,NA,NA,NA,NA
 "k119_45857_length_2687_cov_9.0000","Bacteria","Actinomycetota","Actinomycetes","Actinomycetales","Micrococcaceae","Glutamicibacter","Glutamicibacter arilaitensis",NA
-"k119_27033_length_1065_cov_6.0000",NA,NA,NA,NA,NA,NA,NA,NA
 "k119_74763_length_3185_cov_5.0000","Bacteria","Pseudomonadota","Gammaproteobacteria","Burkholderiales","Burkholderiaceae_C","Acidovorax","Acidovorax temperans",NA
 "k119_162717_length_291759_cov_18.9975","Bacteria","Pseudomonadota","Gammaproteobacteria","Burkholderiales","Burkholderiaceae_C","Variovorax","Variovorax sp001577265",NA
-"k141_494640_length_15663_cov_21.9215",NA,NA,NA,NA,NA,NA,NA,NA
 "k141_488475_length_3413_cov_22.0000","Bacteria","Pseudomonadota","Alphaproteobacteria","Rhizobiales","Beijerinckiaceae","Methylobacterium","Methylobacterium tardum",NA
 "k141_322681_length_278140_cov_14.1513","Bacteria","Pseudomonadota","Gammaproteobacteria","Burkholderiales","Burkholderiaceae","Ralstonia","Ralstonia solanacearum",NA
 "k141_893828_length_11085_cov_61.7632","Bacteria","Pseudomonadota","Alphaproteobacteria","Rhizobiales","Beijerinckiaceae","Methylobacterium","Methylobacterium tardum",NA
-"k141_590465_length_4732_cov_7.0000",NA,NA,NA,NA,NA,NA,NA,NA
 "k141_1624392_length_887648_cov_26.6257","Bacteria","Pseudomonadota","Gammaproteobacteria","Pseudomonadales","Pseudomonadaceae","Chryseomonas",NA,NA
 "k141_897294_length_196841_cov_26.6296","Bacteria","Pseudomonadota","Gammaproteobacteria","Burkholderiales","Burkholderiaceae","Ralstonia","Ralstonia syzygii",NA
-"k141_206140_length_3962_cov_8.0000",NA,NA,NA,NA,NA,NA,NA,NA
-"k141_1375178_length_1921_cov_1631.4399",NA,NA,NA,NA,NA,NA,NA,NA
 "k141_1886712_length_52008_cov_10.0000","Bacteria","Pseudomonadota","Gammaproteobacteria","Burkholderiales","Burkholderiaceae","Ralstonia","Ralstonia sp049913345",NA
 "k141_585786_length_37167_cov_63.0426","Bacteria","Pseudomonadota","Alphaproteobacteria","Rhizobiales","Beijerinckiaceae","Methylobacterium","Methylobacterium mesophilicum_A",NA
 "k141_95481_length_5194_cov_61.0425","Bacteria","Pseudomonadota","Alphaproteobacteria","Rhizobiales","Beijerinckiaceae","Methylobacterium","Methylobacterium tardum",NA
 "k141_954436_length_164799_cov_12.0000","Bacteria","Pseudomonadota","Gammaproteobacteria","Burkholderiales","Burkholderiaceae","Ralstonia","Ralstonia solanacearum",NA
-"k141_618431_length_5652_cov_26.7654",NA,NA,NA,NA,NA,NA,NA,NA
 "k141_1457605_length_4266_cov_515.1270","Bacteria","Pseudomonadota","Alphaproteobacteria","Rhizobiales","Beijerinckiaceae","Methylobacterium","Methylobacterium sp008000895",NA
-"k141_1870605_length_1318_cov_5.0000",NA,NA,NA,NA,NA,NA,NA,NA
-"k141_580057_length_1158_cov_5.0000",NA,NA,NA,NA,NA,NA,NA,NA
 "k141_284504_length_33639_cov_8.0000","Bacteria","Pseudomonadota","Gammaproteobacteria","Burkholderiales","Burkholderiaceae","Ralstonia",NA,NA
 "k141_1908345_length_24506_cov_18.9173","Bacteria","Pseudomonadota","Alphaproteobacteria","Rhizobiales","Beijerinckiaceae","Methylobacterium","Methylobacterium mesophilicum_A",NA
-"k141_1010963_length_12217_cov_21.6390",NA,NA,NA,NA,NA,NA,NA,NA
-"k141_1834889_length_1697_cov_4.0000",NA,NA,NA,NA,NA,NA,NA,NA
 "k141_297800_length_25366_cov_17.0000","Bacteria","Pseudomonadota","Gammaproteobacteria","Pseudomonadales","Pseudomonadaceae","Aquipseudomonas",NA,NA
 "k141_79007_length_12047_cov_20.0998","Bacteria","Pseudomonadota","Gammaproteobacteria","Pseudomonadales","Pseudomonadaceae","Aquipseudomonas",NA,NA
 "k141_480390_length_10575_cov_14.0000","Bacteria","Pseudomonadota","Gammaproteobacteria","Pseudomonadales","Pseudomonadaceae","Aquipseudomonas",NA,NA
-"k141_728255_length_1021_cov_2.0000",NA,NA,NA,NA,NA,NA,NA,NA
 "k141_892373_length_10212_cov_8.0000","Bacteria","Pseudomonadota","Gammaproteobacteria",NA,NA,NA,NA,NA
 "k141_873808_length_7101_cov_10.0000","Bacteria","Pseudomonadota","Gammaproteobacteria","Pseudomonadales","Pseudomonadaceae","Aquipseudomonas","Aquipseudomonas bambusae",NA
 "k141_917285_length_2424_cov_5.0000","Bacteria","Pseudomonadota","Gammaproteobacteria","Pseudomonadales","Pseudomonadaceae","Aquipseudomonas","Aquipseudomonas sp900108875",NA
-"k141_442699_length_1997_cov_7.0000",NA,NA,NA,NA,NA,NA,NA,NA
-"k141_179032_length_1514_cov_4.9709",NA,NA,NA,NA,NA,NA,NA,NA
 "k141_784829_length_30336_cov_12.1145","Bacteria","Pseudomonadota","Gammaproteobacteria","Enterobacterales","Enterobacteriaceae","Rahnella","Rahnella variigena",NA
 "k141_983119_length_23710_cov_8.7097","Bacteria","Pseudomonadota","Gammaproteobacteria","Enterobacterales","Enterobacteriaceae","Rahnella","Rahnella variigena",NA
 "k141_419260_length_18206_cov_11.0000","Bacteria","Pseudomonadota","Gammaproteobacteria","Enterobacterales","Enterobacteriaceae","Rahnella","Rahnella variigena",NA
@@ -418,11 +367,6 @@ contig_name,Kingdom,Phylum,Class,Order,Family,Genus,Species,Strain
 "k141_123178_length_3339_cov_7.0000","Bacteria","Pseudomonadota","Gammaproteobacteria","Pseudomonadales","Pseudomonadaceae","Aquipseudomonas",NA,NA
 "k141_821873_length_3176_cov_11.0000","Bacteria","Pseudomonadota","Gammaproteobacteria","Pseudomonadales","Pseudomonadaceae","Aquipseudomonas","Aquipseudomonas sp009834565",NA
 "k141_932911_length_2710_cov_7.0000","Bacteria","Pseudomonadota","Gammaproteobacteria","Pseudomonadales","Pseudomonadaceae","Aquipseudomonas","Aquipseudomonas sp026153515",NA
-"k141_101699_length_1485_cov_4.9859",NA,NA,NA,NA,NA,NA,NA,NA
-"k141_83064_length_1387_cov_7.0000",NA,NA,NA,NA,NA,NA,NA,NA
-"k141_957256_length_1017_cov_7.0000",NA,NA,NA,NA,NA,NA,NA,NA
-"k141_765017_length_1493_cov_5.9615",NA,NA,NA,NA,NA,NA,NA,NA
-"k141_49906_length_1415_cov_7.0000",NA,NA,NA,NA,NA,NA,NA,NA
 "k141_1540_length_41336_cov_16.9038","Bacteria","Pseudomonadota","Gammaproteobacteria","Pseudomonadales","Pseudomonadaceae","Aquipseudomonas","Aquipseudomonas helmanticensis",NA
 "k141_133431_length_30920_cov_81.6670","Bacteria","Pseudomonadota","Gammaproteobacteria","Pseudomonadales","Pseudomonadaceae","Aquipseudomonas","Aquipseudomonas helmanticensis",NA
 "k141_81537_length_21365_cov_50.9430","Bacteria","Pseudomonadota","Gammaproteobacteria","Pseudomonadales","Pseudomonadaceae","Aquipseudomonas","Aquipseudomonas helmanticensis",NA
@@ -430,18 +374,13 @@ contig_name,Kingdom,Phylum,Class,Order,Family,Genus,Species,Strain
 "k141_47782_length_4805_cov_15.0000","Bacteria","Pseudomonadota","Gammaproteobacteria","Pseudomonadales","Pseudomonadaceae","Aquipseudomonas","Aquipseudomonas koreensis_A",NA
 "k141_37405_length_5877_cov_16.3021","Bacteria","Bacillota","Bacilli","Lactobacillales","Streptococcaceae","Lactococcus",NA,NA
 "k141_80978_length_3900_cov_72.0000","Bacteria","Bacillota","Bacilli","Lactobacillales","Streptococcaceae","Lactococcus",NA,NA
-"k141_118032_length_1008_cov_11.0000",NA,NA,NA,NA,NA,NA,NA,NA
 "k141_1363_length_2917_cov_4.0000","Bacteria","Pseudomonadota","Gammaproteobacteria","Pseudomonadales","Pseudomonadaceae","Aquipseudomonas","Aquipseudomonas sp000829415",NA
-"k141_74385_length_1100_cov_4.0000",NA,NA,NA,NA,NA,NA,NA,NA
-"k141_27052_length_1030_cov_4.0000",NA,NA,NA,NA,NA,NA,NA,NA
-"k141_37321_length_1039_cov_3.0000",NA,NA,NA,NA,NA,NA,NA,NA
 "k141_29629_length_4876_cov_6.0000","Bacteria","Pseudomonadota","Gammaproteobacteria","Pseudomonadales","Pseudomonadaceae","Aquipseudomonas",NA,NA
 "k141_21021_length_125051_cov_16.9995","Bacteria","Pseudomonadota","Gammaproteobacteria","Pseudomonadales","Pseudomonadaceae","Aquipseudomonas",NA,NA
 "k141_42900_length_114947_cov_16.2113","Bacteria","Pseudomonadota","Gammaproteobacteria","Pseudomonadales","Pseudomonadaceae","Aquipseudomonas",NA,NA
 "k141_12777_length_75351_cov_14.9998","Bacteria","Pseudomonadota","Gammaproteobacteria","Pseudomonadales","Pseudomonadaceae","Aquipseudomonas",NA,NA
 "k141_67027_length_50665_cov_15.0112","Bacteria","Pseudomonadota","Gammaproteobacteria","Pseudomonadales","Pseudomonadaceae","Aquipseudomonas",NA,NA
 "k141_40998_length_3443_cov_4.0000","Bacteria","Pseudomonadota","Gammaproteobacteria","Pseudomonadales","Pseudomonadaceae","Aquipseudomonas",NA,NA
-"k141_46331_length_1305_cov_4.0000",NA,NA,NA,NA,NA,NA,NA,NA
 "k141_14349_length_125051_cov_14.9988","Bacteria","Pseudomonadota","Gammaproteobacteria","Pseudomonadales","Pseudomonadaceae","Aquipseudomonas",NA,NA
 "k141_25831_length_114947_cov_13.9950","Bacteria","Pseudomonadota","Gammaproteobacteria","Pseudomonadales","Pseudomonadaceae","Aquipseudomonas",NA,NA
 "k141_27699_length_75521_cov_12.0024","Bacteria","Pseudomonadota","Gammaproteobacteria","Pseudomonadales","Pseudomonadaceae","Aquipseudomonas",NA,NA
@@ -492,15 +431,11 @@ contig_name,Kingdom,Phylum,Class,Order,Family,Genus,Species,Strain
 "k119_20996_length_7866_cov_13.9502","Bacteria","Pseudomonadota","Gammaproteobacteria","Enterobacterales","Enterobacteriaceae","Pantoea","Pantoea eucalypti",NA
 "k119_27370_length_7782_cov_13.9661","Bacteria","Pseudomonadota","Gammaproteobacteria","Enterobacterales","Enterobacteriaceae",NA,NA,NA
 "k119_18565_length_3170_cov_7.0000","Bacteria","Pseudomonadota","Gammaproteobacteria","Pseudomonadales","Pseudomonadaceae","Aquipseudomonas","Aquipseudomonas siliginis",NA
-"k119_27020_length_1412_cov_5.0000",NA,NA,NA,NA,NA,NA,NA,NA
 "k119_138983_length_12046_cov_9.0000","Bacteria","Pseudomonadota","Gammaproteobacteria","Enterobacterales","Enterobacteriaceae",NA,NA,NA
 "k119_71201_length_10220_cov_22.1248","Bacteria","Pseudomonadota","Gammaproteobacteria","Pseudomonadales","Pseudomonadaceae","Aquipseudomonas","Aquipseudomonas coleopterorum",NA
 "k119_21759_length_8340_cov_5.8443","Bacteria","Pseudomonadota","Gammaproteobacteria","Enterobacterales","Enterobacteriaceae",NA,NA,NA
 "k119_88757_length_5170_cov_5.0000","Bacteria","Pseudomonadota","Gammaproteobacteria","Enterobacterales","Enterobacteriaceae",NA,NA,NA
 "k119_16098_length_4784_cov_7.0000","Bacteria","Bacillota","Bacilli","Exiguobacteriales","Exiguobacteriaceae","Exiguobacterium_A","Exiguobacterium_A artemiae",NA
-"k119_37063_length_1657_cov_4.0000",NA,NA,NA,NA,NA,NA,NA,NA
-"k119_55617_length_1244_cov_12.5182",NA,NA,NA,NA,NA,NA,NA,NA
-"k119_25940_length_1224_cov_3.0000",NA,NA,NA,NA,NA,NA,NA,NA
 "k119_29944_length_558988_cov_26.9591","Bacteria","Pseudomonadota","Gammaproteobacteria","Enterobacterales","Enterobacteriaceae","Pantoea","Pantoea agglomerans",NA
 "k119_18825_length_527403_cov_23.0576","Bacteria","Pseudomonadota","Gammaproteobacteria","Pseudomonadales","Moraxellaceae","Acinetobacter",NA,NA
 "k119_75451_length_497475_cov_30.1237","Bacteria","Pseudomonadota","Gammaproteobacteria","Pseudomonadales","Moraxellaceae","Acinetobacter",NA,NA
@@ -539,7 +474,6 @@ contig_name,Kingdom,Phylum,Class,Order,Family,Genus,Species,Strain
 "k119_42457_length_8898_cov_9.0000","Bacteria","Pseudomonadota","Gammaproteobacteria","Pseudomonadales","Pseudomonadaceae","Aquipseudomonas","Aquipseudomonas coleopterorum",NA
 "k119_32084_length_6970_cov_9.0000","Bacteria","Pseudomonadota","Gammaproteobacteria","Pseudomonadales","Pseudomonadaceae","Aquipseudomonas","Aquipseudomonas coleopterorum",NA
 "k119_31442_length_4240_cov_10.0000","Bacteria","Pseudomonadota","Gammaproteobacteria","Enterobacterales","Enterobacteriaceae",NA,NA,NA
-"k119_102545_length_1703_cov_4.0000",NA,NA,NA,NA,NA,NA,NA,NA
 "k119_50912_length_31259_cov_8.0000","Bacteria","Pseudomonadota","Gammaproteobacteria","Pseudomonadales","Pseudomonadaceae","Aquipseudomonas",NA,NA
 "k119_103954_length_27322_cov_8.0000","Bacteria","Pseudomonadota","Gammaproteobacteria","Pseudomonadales","Pseudomonadaceae","Aquipseudomonas",NA,NA
 "k119_67079_length_23433_cov_7.9940","Bacteria","Pseudomonadota","Gammaproteobacteria","Pseudomonadales","Pseudomonadaceae","Aquipseudomonas",NA,NA
@@ -547,7 +481,6 @@ contig_name,Kingdom,Phylum,Class,Order,Family,Genus,Species,Strain
 "k119_24444_length_6670_cov_6.0000","Bacteria","Pseudomonadota","Gammaproteobacteria","Enterobacterales","Enterobacteriaceae",NA,NA,NA
 "k119_91410_length_6162_cov_6.0000","Bacteria","Pseudomonadota","Gammaproteobacteria","Enterobacterales","Enterobacteriaceae",NA,NA,NA
 "k119_1167_length_5781_cov_6.0000","Bacteria","Pseudomonadota","Gammaproteobacteria","Pseudomonadales","Pseudomonadaceae","Aquipseudomonas",NA,NA
-"k119_38931_length_1702_cov_5.9368",NA,NA,NA,NA,NA,NA,NA,NA
 "k119_103716_length_10855_cov_8.0000","Bacteria","Pseudomonadota","Gammaproteobacteria","Pseudomonadales","Pseudomonadaceae","Aquipseudomonas","Aquipseudomonas sp026153515",NA
 "k119_59402_length_10267_cov_7.0000","Bacteria","Pseudomonadota","Gammaproteobacteria","Enterobacterales","Enterobacteriaceae","Pantoea","Pantoea agglomerans",NA
 "k119_7956_length_9392_cov_8.3024","Bacteria","Pseudomonadota","Gammaproteobacteria","Enterobacterales","Enterobacteriaceae",NA,NA,NA
@@ -557,7 +490,6 @@ contig_name,Kingdom,Phylum,Class,Order,Family,Genus,Species,Strain
 "k119_16583_length_21867_cov_12.1201","Bacteria","Pseudomonadota","Gammaproteobacteria","Pseudomonadales","Pseudomonadaceae","Aquipseudomonas","Aquipseudomonas sp900585815",NA
 "k119_19634_length_15016_cov_11.9129","Bacteria","Pseudomonadota","Gammaproteobacteria","Pseudomonadales","Pseudomonadaceae","Aquipseudomonas","Aquipseudomonas sp900585815",NA
 "k119_7075_length_12661_cov_7.9461","Bacteria","Pseudomonadota","Gammaproteobacteria","Pseudomonadales","Pseudomonadaceae","Aquipseudomonas","Aquipseudomonas sp900585815",NA
-"k119_75294_length_1686_cov_3.6171",NA,NA,NA,NA,NA,NA,NA,NA
 "k119_13814_length_524382_cov_12.1206","Bacteria","Bacillota","Bacilli","Lactobacillales","Enterococcaceae","Enterococcus_L","Enterococcus_L haemoperoxidus",NA
 "k119_99621_length_253423_cov_9.0000","Bacteria","Bacillota","Bacilli","Lactobacillales","Enterococcaceae","Enterococcus_L","Enterococcus_L haemoperoxidus",NA
 "k119_7241_length_21680_cov_11.0000","Bacteria","Pseudomonadota","Gammaproteobacteria","Enterobacterales","Enterobacteriaceae",NA,NA,NA
@@ -565,7 +497,6 @@ contig_name,Kingdom,Phylum,Class,Order,Family,Genus,Species,Strain
 "k119_46133_length_16340_cov_13.0000","Bacteria","Pseudomonadota","Gammaproteobacteria","Enterobacterales","Enterobacteriaceae",NA,NA,NA
 "k119_31803_length_8806_cov_30.2063","Bacteria","Pseudomonadota","Gammaproteobacteria","Pseudomonadales","Pseudomonadaceae","Aquipseudomonas","Aquipseudomonas coleopterorum",NA
 "k119_42097_length_5093_cov_5.0000","Bacteria","Pseudomonadota","Gammaproteobacteria","Pseudomonadales","Moraxellaceae","Acinetobacter","Acinetobacter guillouiae",NA
-"k119_111107_length_1809_cov_4.0000",NA,NA,NA,NA,NA,NA,NA,NA
 "k119_44948_length_313457_cov_9.9999","Bacteria","Pseudomonadota","Gammaproteobacteria","Pseudomonadales","Moraxellaceae","Acinetobacter",NA,NA
 "k119_28160_length_242144_cov_7.9994","Bacteria","Pseudomonadota","Gammaproteobacteria","Pseudomonadales","Moraxellaceae","Acinetobacter",NA,NA
 "k119_90955_length_90483_cov_16.1510","Bacteria","Pseudomonadota","Gammaproteobacteria","Pseudomonadales","Pseudomonadaceae","Aquipseudomonas","Aquipseudomonas sp000282275",NA
@@ -679,7 +610,6 @@ contig_name,Kingdom,Phylum,Class,Order,Family,Genus,Species,Strain
 "k119_46472_length_3526_cov_7.0000","Bacteria","Pseudomonadota","Gammaproteobacteria","Enterobacterales","Enterobacteriaceae","Erwinia","Erwinia aphidicola",NA
 "k119_104258_length_3316_cov_7.9575","Bacteria","Pseudomonadota","Gammaproteobacteria","Pseudomonadales","Pseudomonadaceae","Aquipseudomonas","Aquipseudomonas sp002843605",NA
 "k119_44559_length_2518_cov_6.0000","Bacteria","Pseudomonadota","Gammaproteobacteria","Enterobacterales","Enterobacteriaceae","Erwinia","Erwinia aphidicola",NA
-"k119_59736_length_1447_cov_5.0000",NA,NA,NA,NA,NA,NA,NA,NA
 "k141_237267_length_35944_cov_10.0000","Bacteria","Pseudomonadota","Gammaproteobacteria","Enterobacterales","Enterobacteriaceae",NA,NA,NA
 "k141_265503_length_27784_cov_11.0000","Bacteria","Pseudomonadota","Gammaproteobacteria","Pseudomonadales","Pseudomonadaceae","Aquipseudomonas","Aquipseudomonas pudica",NA
 "k141_249859_length_26225_cov_10.0000","Bacteria","Pseudomonadota","Gammaproteobacteria","Enterobacterales","Enterobacteriaceae",NA,NA,NA
@@ -701,9 +631,7 @@ contig_name,Kingdom,Phylum,Class,Order,Family,Genus,Species,Strain
 "k141_20070_length_3262_cov_6.0000","Bacteria","Pseudomonadota","Gammaproteobacteria",NA,NA,NA,NA,NA
 "k141_208800_length_2890_cov_10.0000","Bacteria","Pseudomonadota","Gammaproteobacteria","Enterobacterales","Enterobacteriaceae",NA,NA,NA
 "k141_252764_length_2348_cov_3.0000","Bacteria","Pseudomonadota","Gammaproteobacteria","Pseudomonadales","Pseudomonadaceae","Pseudomonas",NA,NA
-"k141_57923_length_1964_cov_9.0000",NA,NA,NA,NA,NA,NA,NA,NA
 "k141_152143_length_5250_cov_7.0000","Bacteria","Pseudomonadota",NA,NA,NA,NA,NA,NA
-"k141_401858_length_1977_cov_5.6623",NA,NA,NA,NA,NA,NA,NA,NA
 "k141_43461_length_613580_cov_67.0367","Bacteria","Pseudomonadota","Gammaproteobacteria","Enterobacterales","Enterobacteriaceae","Enterobacter","Enterobacter sp003057745",NA
 "k141_38922_length_563605_cov_38.9003","Bacteria","Pseudomonadota","Gammaproteobacteria","Enterobacterales","Enterobacteriaceae","Pantoea","Pantoea deleyi",NA
 "k141_43472_length_452912_cov_53.3025","Bacteria","Pseudomonadota","Gammaproteobacteria","Enterobacterales","Enterobacteriaceae","Enterobacter","Enterobacter sp003057745",NA
@@ -783,13 +711,6 @@ contig_name,Kingdom,Phylum,Class,Order,Family,Genus,Species,Strain
 "k141_45298_length_2546_cov_7.0000","Bacteria","Pseudomonadota","Gammaproteobacteria","Enterobacterales","Enterobacteriaceae",NA,NA,NA
 "k141_15720_length_2494_cov_5.0000","Bacteria","Pseudomonadota","Gammaproteobacteria","Enterobacterales","Enterobacteriaceae","Enterobacter","Enterobacter pneumoniae",NA
 "k141_18340_length_2285_cov_6.9202","Bacteria","Pseudomonadota","Gammaproteobacteria","Enterobacterales","Enterobacteriaceae","Enterobacter","Enterobacter pneumoniae",NA
-"k141_47243_length_1941_cov_5.0000",NA,NA,NA,NA,NA,NA,NA,NA
-"k141_82670_length_1896_cov_5.0000",NA,NA,NA,NA,NA,NA,NA,NA
-"k141_32134_length_1834_cov_9.0000",NA,NA,NA,NA,NA,NA,NA,NA
-"k141_40675_length_1760_cov_7.0000",NA,NA,NA,NA,NA,NA,NA,NA
-"k141_40380_length_1751_cov_90.0000",NA,NA,NA,NA,NA,NA,NA,NA
-"k141_37345_length_1508_cov_4.0000",NA,NA,NA,NA,NA,NA,NA,NA
-"k141_24903_length_1137_cov_7.0000",NA,NA,NA,NA,NA,NA,NA,NA
 "k141_93772_length_81653_cov_1065.2098","Bacteria","Pseudomonadota","Gammaproteobacteria","Pseudomonadales","Moraxellaceae","Acinetobacter","Acinetobacter pittii",NA
 "k141_133881_length_58203_cov_592.4397","Bacteria",NA,NA,NA,NA,NA,NA,NA
 "k141_132240_length_49599_cov_1405.2532","Bacteria",NA,NA,NA,NA,NA,NA,NA
@@ -883,18 +804,10 @@ contig_name,Kingdom,Phylum,Class,Order,Family,Genus,Species,Strain
 "k141_137021_length_2946_cov_5.9376","Bacteria",NA,NA,NA,NA,NA,NA,NA
 "k141_186998_length_2864_cov_20.3643","Bacteria","Pseudomonadota","Gammaproteobacteria","Enterobacterales","Enterobacteriaceae",NA,NA,NA
 "k141_18091_length_2480_cov_14.0000","Bacteria","Pseudomonadota","Gammaproteobacteria","Xanthomonadales","Xanthomonadaceae","Stenotrophomonas","Stenotrophomonas muris",NA
-"k141_108122_length_2469_cov_13.2577",NA,NA,NA,NA,NA,NA,NA,NA
 "k141_44410_length_2293_cov_23.3039","Bacteria","Pseudomonadota","Gammaproteobacteria","Enterobacterales","Enterobacteriaceae",NA,NA,NA
 "k141_125386_length_2219_cov_143.5934","Bacteria","Pseudomonadota","Gammaproteobacteria","Pseudomonadales","Pseudomonadaceae","Aquipseudomonas","Aquipseudomonas promysalinigenes",NA
 "k141_104981_length_2204_cov_11.8827","Bacteria","Pseudomonadota","Gammaproteobacteria","Xanthomonadales","Xanthomonadaceae","Stenotrophomonas","Stenotrophomonas muris",NA
 "k141_79572_length_2110_cov_8.0000","Bacteria","Pseudomonadota","Gammaproteobacteria","Xanthomonadales","Xanthomonadaceae","Stenotrophomonas","Stenotrophomonas muris",NA
-"k141_39804_length_1950_cov_495.3289",NA,NA,NA,NA,NA,NA,NA,NA
-"k141_190256_length_1866_cov_9.0000",NA,NA,NA,NA,NA,NA,NA,NA
-"k141_190648_length_1732_cov_17.0000",NA,NA,NA,NA,NA,NA,NA,NA
-"k141_121060_length_1692_cov_19.2824",NA,NA,NA,NA,NA,NA,NA,NA
-"k141_19389_length_1306_cov_37.9682",NA,NA,NA,NA,NA,NA,NA,NA
-"k141_114954_length_1292_cov_52.6968",NA,NA,NA,NA,NA,NA,NA,NA
-"k141_27092_length_1131_cov_6.0000",NA,NA,NA,NA,NA,NA,NA,NA
 "k141_135070_length_442028_cov_93.6822","Bacteria","Bacteroidota","Bacteroidia","Flavobacteriales","Weeksellaceae","Chryseobacterium","Chryseobacterium aureum",NA
 "k141_135923_length_275761_cov_171.2130","Bacteria","Pseudomonadota","Gammaproteobacteria","Pseudomonadales","Pseudomonadaceae","Aquipseudomonas","Aquipseudomonas promysalinigenes",NA
 "k141_113918_length_271985_cov_104.3419","Bacteria","Bacteroidota","Bacteroidia","Flavobacteriales","Weeksellaceae","Chryseobacterium","Chryseobacterium aureum",NA
@@ -924,7 +837,6 @@ contig_name,Kingdom,Phylum,Class,Order,Family,Genus,Species,Strain
 "k141_734764_length_32839_cov_23.0000","Bacteria","Pseudomonadota","Gammaproteobacteria","Burkholderiales","Burkholderiaceae_C","Paracidovorax","Paracidovorax cattleyae",NA
 "k141_710506_length_5940_cov_9.0000","Bacteria","Bacteroidota","Bacteroidia","Flavobacteriales","Weeksellaceae","Chryseobacterium","Chryseobacterium sp039727685",NA
 "k141_504397_length_4716_cov_6.0000","Bacteria","Pseudomonadota","Alphaproteobacteria","Caulobacterales","Caulobacteraceae","Caulobacter",NA,NA
-"k141_668372_length_1119_cov_8.0000",NA,NA,NA,NA,NA,NA,NA,NA
 "k141_75862_length_771487_cov_23.2557","Bacteria","Pseudomonadota","Gammaproteobacteria","Enterobacterales","Enterobacteriaceae","Pantoea",NA,NA
 "k141_60100_length_306390_cov_24.1058","Bacteria","Pseudomonadota","Gammaproteobacteria","Enterobacterales","Enterobacteriaceae","Pantoea",NA,NA
 "k141_97755_length_117770_cov_19.9214","Bacteria","Pseudomonadota","Gammaproteobacteria","Enterobacterales","Enterobacteriaceae","Pluralibacter","Pluralibacter gergoviae",NA
@@ -1004,8 +916,6 @@ contig_name,Kingdom,Phylum,Class,Order,Family,Genus,Species,Strain
 "k141_188163_length_4880_cov_43.0534","Bacteria",NA,NA,NA,NA,NA,NA,NA
 "k141_1179_length_4285_cov_15.9790","Bacteria","Pseudomonadota","Gammaproteobacteria","Pseudomonadales","Moraxellaceae","Acinetobacter","Acinetobacter nosocomialis",NA
 "k141_118434_length_4064_cov_21.9444","Bacteria","Pseudomonadota","Gammaproteobacteria","Pseudomonadales","Moraxellaceae","Acinetobacter",NA,NA
-"k141_195141_length_1477_cov_3.0000",NA,NA,NA,NA,NA,NA,NA,NA
-"k141_90420_length_1009_cov_188.0000",NA,NA,NA,NA,NA,NA,NA,NA
 "k141_153087_length_654202_cov_48.0004","Bacteria","Pseudomonadota","Gammaproteobacteria","Enterobacterales","Enterobacteriaceae","Enterobacter","Enterobacter vonholyi",NA
 "k141_33571_length_499516_cov_103.0261","Bacteria","Pseudomonadota","Gammaproteobacteria","Enterobacterales","Enterobacteriaceae","Enterobacter","Enterobacter vonholyi",NA
 "k141_53634_length_480596_cov_75.0199","Bacteria","Pseudomonadota","Gammaproteobacteria","Enterobacterales","Enterobacteriaceae","Enterobacter","Enterobacter vonholyi",NA
@@ -1115,8 +1025,6 @@ contig_name,Kingdom,Phylum,Class,Order,Family,Genus,Species,Strain
 "k141_7744_length_3158_cov_35.5264","Bacteria","Pseudomonadota","Gammaproteobacteria","Enterobacterales","Enterobacteriaceae",NA,NA,NA
 "k141_285992_length_2862_cov_37.1959","Bacteria","Pseudomonadota","Gammaproteobacteria","Enterobacterales","Enterobacteriaceae",NA,NA,NA
 "k141_80745_length_2004_cov_67.0955","Bacteria","Pseudomonadota","Gammaproteobacteria","Enterobacterales","Enterobacteriaceae","Pantoea",NA,NA
-"k141_3711_length_1991_cov_28.2497",NA,NA,NA,NA,NA,NA,NA,NA
-"k141_49020_length_1186_cov_5.0000",NA,NA,NA,NA,NA,NA,NA,NA
 "k141_17165_length_808705_cov_36.8843","Bacteria","Pseudomonadota","Gammaproteobacteria","Enterobacterales","Enterobacteriaceae",NA,NA,NA
 "k141_42582_length_736791_cov_32.6245","Bacteria","Pseudomonadota","Gammaproteobacteria","Enterobacterales","Enterobacteriaceae",NA,NA,NA
 "k141_21510_length_551177_cov_39.9012","Bacteria","Pseudomonadota","Gammaproteobacteria","Enterobacterales","Enterobacteriaceae","Enterobacter","Enterobacter kobei",NA
@@ -1152,7 +1060,6 @@ contig_name,Kingdom,Phylum,Class,Order,Family,Genus,Species,Strain
 "k141_41739_length_12673_cov_68.9638","Bacteria","Pseudomonadota","Gammaproteobacteria","Pseudomonadales","Pseudomonadaceae","Aquipseudomonas","Aquipseudomonas promysalinigenes",NA
 "k141_7188_length_4926_cov_403.6855","Bacteria","Pseudomonadota","Gammaproteobacteria","Enterobacterales","Enterobacteriaceae","Pantoea",NA,NA
 "k141_23442_length_2175_cov_3.0000","Bacteria","Pseudomonadota","Gammaproteobacteria","Pseudomonadales","Moraxellaceae","Acinetobacter",NA,NA
-"k141_34744_length_1961_cov_6.0000",NA,NA,NA,NA,NA,NA,NA,NA
 "k141_19677_length_833758_cov_855.6641","Bacteria","Pseudomonadota","Gammaproteobacteria","Enterobacterales","Enterobacteriaceae","Pantoea","Pantoea sp003236715",NA
 "k141_135044_length_696356_cov_894.8608","Bacteria","Pseudomonadota","Gammaproteobacteria","Enterobacterales","Enterobacteriaceae","Pantoea","Pantoea sp003236715",NA
 "k141_45134_length_496838_cov_41.5162","Bacteria","Pseudomonadota","Gammaproteobacteria","Pseudomonadales","Moraxellaceae","Acinetobacter","Acinetobacter nosocomialis",NA
@@ -1246,7 +1153,6 @@ contig_name,Kingdom,Phylum,Class,Order,Family,Genus,Species,Strain
 "k141_31433_length_3176_cov_59.1466","Bacteria","Pseudomonadota","Gammaproteobacteria","Enterobacterales","Enterobacteriaceae","Klebsiella",NA,NA
 "k141_473_length_3098_cov_91.2377","Bacteria","Pseudomonadota","Gammaproteobacteria","Enterobacterales","Enterobacteriaceae","Klebsiella","Klebsiella quasipneumoniae",NA
 "k141_25364_length_3054_cov_121.6502","Bacteria","Pseudomonadota","Gammaproteobacteria","Enterobacterales","Enterobacteriaceae","Klebsiella",NA,NA
-"k141_18680_length_1041_cov_24.0067",NA,NA,NA,NA,NA,NA,NA,NA
 "k141_126795_length_213358_cov_19.9980","Bacteria","Pseudomonadota","Gammaproteobacteria","Pseudomonadales","Moraxellaceae","Acinetobacter","Acinetobacter nosocomialis",NA
 "k141_73722_length_119616_cov_19.0515","Bacteria","Pseudomonadota","Gammaproteobacteria","Pseudomonadales","Moraxellaceae","Acinetobacter","Acinetobacter nosocomialis",NA
 "k141_167017_length_119162_cov_20.1925","Bacteria","Pseudomonadota","Gammaproteobacteria","Pseudomonadales","Moraxellaceae","Acinetobacter","Acinetobacter nosocomialis",NA
@@ -1285,7 +1191,6 @@ contig_name,Kingdom,Phylum,Class,Order,Family,Genus,Species,Strain
 "k141_140911_length_10420_cov_20.9977","Bacteria","Pseudomonadota","Gammaproteobacteria","Pseudomonadales","Moraxellaceae","Acinetobacter",NA,NA
 "k141_247180_length_9864_cov_38.0036","Bacteria","Pseudomonadota","Gammaproteobacteria","Burkholderiales","Burkholderiaceae_C","Paracidovorax",NA,NA
 "k141_169617_length_7433_cov_11.0000","Bacteria","Bacillota","Bacilli","Exiguobacteriales","Exiguobacteriaceae","Exiguobacterium_A","Exiguobacterium_A indicum",NA
-"k141_268724_length_1691_cov_7.0000",NA,NA,NA,NA,NA,NA,NA,NA
 "k141_65405_length_296269_cov_1085.0180","Bacteria","Bacillota","Bacilli","Exiguobacteriales","Exiguobacteriaceae","Exiguobacterium_A",NA,NA
 "k141_60455_length_107238_cov_32.9740","Bacteria","Pseudomonadota","Gammaproteobacteria","Pseudomonadales","Pseudomonadaceae","Aquipseudomonas",NA,NA
 "k141_4195_length_106196_cov_32.0000","Bacteria","Pseudomonadota","Gammaproteobacteria","Pseudomonadales","Pseudomonadaceae","Aquipseudomonas",NA,NA
@@ -1312,7 +1217,6 @@ contig_name,Kingdom,Phylum,Class,Order,Family,Genus,Species,Strain
 "k141_161001_length_5056_cov_6.0000","Bacteria","Pseudomonadota","Gammaproteobacteria","Pseudomonadales","Moraxellaceae","Acinetobacter",NA,NA
 "k141_169800_length_4131_cov_7.0000","Bacteria",NA,NA,NA,NA,NA,NA,NA
 "k141_76059_length_3523_cov_99.2596","Bacteria","Pseudomonadota","Gammaproteobacteria","Pseudomonadales","Moraxellaceae","Acinetobacter","Acinetobacter soli",NA
-"k141_179116_length_1795_cov_5.0000",NA,NA,NA,NA,NA,NA,NA,NA
 "k141_17095_length_113987_cov_1387.5064","Bacteria","Pseudomonadota","Gammaproteobacteria","Pseudomonadales","Moraxellaceae","Acinetobacter","Acinetobacter soli",NA
 "k141_69337_length_71354_cov_21.9881","Bacteria","Pseudomonadota","Gammaproteobacteria","Pseudomonadales","Moraxellaceae","Acinetobacter","Acinetobacter nosocomialis",NA
 "k141_20339_length_55204_cov_18.9256","Bacteria","Pseudomonadota","Gammaproteobacteria","Pseudomonadales","Moraxellaceae","Acinetobacter","Acinetobacter nosocomialis",NA
@@ -1349,8 +1253,6 @@ contig_name,Kingdom,Phylum,Class,Order,Family,Genus,Species,Strain
 "k141_28204_length_3398_cov_11.0000","Bacteria","Pseudomonadota","Gammaproteobacteria","Pseudomonadales","Moraxellaceae","Acinetobacter",NA,NA
 "k141_8255_length_2992_cov_14.0000","Bacteria","Pseudomonadota","Gammaproteobacteria","Enterobacterales","Enterobacteriaceae",NA,NA,NA
 "k141_30047_length_2353_cov_8.0000","Bacteria","Pseudomonadota","Gammaproteobacteria","Enterobacterales","Enterobacteriaceae",NA,NA,NA
-"k141_29609_length_1818_cov_9.0000",NA,NA,NA,NA,NA,NA,NA,NA
-"k141_32693_length_1061_cov_5.0000",NA,NA,NA,NA,NA,NA,NA,NA
 "k141_78714_length_39649_cov_46.1408","Bacteria","Bacteroidota","Bacteroidia","Flavobacteriales","Weeksellaceae","Chryseobacterium","Chryseobacterium sp039727685",NA
 "k141_191441_length_39632_cov_29.0071","Bacteria","Pseudomonadota","Gammaproteobacteria","Burkholderiales","Burkholderiaceae_C","Roseateles","Roseateles amylovorans",NA
 "k141_10409_length_39187_cov_39.8613","Bacteria","Pseudomonadota","Gammaproteobacteria","Enterobacterales","Enterobacteriaceae","Pantoea",NA,NA
@@ -1431,7 +1333,6 @@ contig_name,Kingdom,Phylum,Class,Order,Family,Genus,Species,Strain
 "k141_230021_length_5585_cov_16.6308","Bacteria","Pseudomonadota","Gammaproteobacteria","Burkholderiales","Burkholderiaceae_C","Paracidovorax","Paracidovorax citrulli",NA
 "k141_53430_length_2977_cov_66.6576","Bacteria","Pseudomonadota","Gammaproteobacteria","Enterobacterales","Enterobacteriaceae","Pantoea",NA,NA
 "k141_10129_length_2049_cov_73.3606","Bacteria","Pseudomonadota","Gammaproteobacteria","Enterobacterales","Enterobacteriaceae","Pantoea",NA,NA
-"k141_277658_length_1903_cov_3.0000",NA,NA,NA,NA,NA,NA,NA,NA
 "k141_87641_length_485731_cov_24.2917","Bacteria","Pseudomonadota","Gammaproteobacteria","Pseudomonadales","Pseudomonadaceae","Aquipseudomonas","Aquipseudomonas promysalinigenes",NA
 "k141_195200_length_328808_cov_30.8483","Bacteria","Pseudomonadota","Gammaproteobacteria","Pseudomonadales","Pseudomonadaceae","Aquipseudomonas","Aquipseudomonas promysalinigenes",NA
 "k141_67928_length_296773_cov_27.6155","Bacteria","Pseudomonadota","Gammaproteobacteria","Pseudomonadales","Pseudomonadaceae","Aquipseudomonas","Aquipseudomonas promysalinigenes",NA
@@ -1451,9 +1352,6 @@ contig_name,Kingdom,Phylum,Class,Order,Family,Genus,Species,Strain
 "k141_122351_length_4284_cov_31.5689","Bacteria","Pseudomonadota","Gammaproteobacteria","Burkholderiales","Burkholderiaceae_C","Paracidovorax","Paracidovorax citrulli",NA
 "k141_108262_length_3976_cov_9.0000","Bacteria","Pseudomonadota","Gammaproteobacteria",NA,NA,NA,NA,NA
 "k141_45985_length_3642_cov_595.6727","Bacteria","Pseudomonadota","Gammaproteobacteria","Pseudomonadales","Moraxellaceae","Acinetobacter","Acinetobacter soli",NA
-"k141_25218_length_1771_cov_12.0000",NA,NA,NA,NA,NA,NA,NA,NA
-"k141_71334_length_1504_cov_8.0000",NA,NA,NA,NA,NA,NA,NA,NA
-"k141_47110_length_1062_cov_3.0000",NA,NA,NA,NA,NA,NA,NA,NA
 "k141_37070_length_722847_cov_39.9994","Bacteria","Pseudomonadota","Gammaproteobacteria","Pseudomonadales","Pseudomonadaceae","Aquipseudomonas","Aquipseudomonas promysalinigenes",NA
 "k141_180618_length_558474_cov_47.5722","Bacteria","Pseudomonadota","Gammaproteobacteria","Pseudomonadales","Pseudomonadaceae","Aquipseudomonas","Aquipseudomonas promysalinigenes",NA
 "k141_126728_length_492673_cov_30.5422","Bacteria","Pseudomonadota","Gammaproteobacteria","Pseudomonadales","Pseudomonadaceae","Aquipseudomonas","Aquipseudomonas promysalinigenes",NA
@@ -1538,12 +1436,6 @@ contig_name,Kingdom,Phylum,Class,Order,Family,Genus,Species,Strain
 "k141_708156_length_2360_cov_20.8256","Bacteria","Pseudomonadota","Gammaproteobacteria","Enterobacterales","Enterobacteriaceae","Escherichia","Escherichia coli",NA
 "k141_69267_length_2238_cov_7.0000","Bacteria",NA,NA,NA,NA,NA,NA,NA
 "k141_116571_length_2174_cov_13.0000","Bacteria","Pseudomonadota","Gammaproteobacteria","Enterobacterales","Enterobacteriaceae",NA,NA,NA
-"k141_164391_length_1952_cov_5.0000",NA,NA,NA,NA,NA,NA,NA,NA
-"k141_737167_length_1909_cov_7.0000",NA,NA,NA,NA,NA,NA,NA,NA
-"k141_545177_length_1851_cov_68.0632",NA,NA,NA,NA,NA,NA,NA,NA
-"k141_14212_length_1815_cov_7.0000",NA,NA,NA,NA,NA,NA,NA,NA
-"k141_641413_length_1697_cov_4.0000",NA,NA,NA,NA,NA,NA,NA,NA
-"k141_129296_length_1063_cov_5.0000",NA,NA,NA,NA,NA,NA,NA,NA
 "k141_25062_length_410314_cov_23.6669","Bacteria","Pseudomonadota","Gammaproteobacteria","Pseudomonadales","Moraxellaceae","Acinetobacter","Acinetobacter seifertii",NA
 "k141_13898_length_153021_cov_21.5272","Bacteria","Pseudomonadota","Gammaproteobacteria","Pseudomonadales","Moraxellaceae","Acinetobacter","Acinetobacter seifertii",NA
 "k141_34440_length_137462_cov_24.9676","Bacteria","Pseudomonadota","Gammaproteobacteria","Pseudomonadales","Moraxellaceae","Acinetobacter","Acinetobacter seifertii",NA
@@ -1596,8 +1488,6 @@ contig_name,Kingdom,Phylum,Class,Order,Family,Genus,Species,Strain
 "k141_186942_length_3977_cov_7.0000","Bacteria","Bacteroidota","Bacteroidia","Flavobacteriales","Weeksellaceae","Chryseobacterium","Chryseobacterium aureum",NA
 "k141_85165_length_3412_cov_35.5549","Bacteria","Pseudomonadota","Gammaproteobacteria","Burkholderiales","Burkholderiaceae_C","Paracidovorax","Paracidovorax citrulli",NA
 "k141_71850_length_3268_cov_7.0000","Bacteria","Pseudomonadota","Gammaproteobacteria","Pseudomonadales","Pseudomonadaceae","Aquipseudomonas","Aquipseudomonas promysalinigenes",NA
-"k141_180493_length_1893_cov_7.0000",NA,NA,NA,NA,NA,NA,NA,NA
-"k141_136812_length_1545_cov_181.1717",NA,NA,NA,NA,NA,NA,NA,NA
 "k141_269049_length_81653_cov_613.9537","Bacteria","Pseudomonadota","Gammaproteobacteria","Pseudomonadales","Moraxellaceae","Acinetobacter","Acinetobacter pittii",NA
 "k141_276516_length_49599_cov_867.1308","Bacteria",NA,NA,NA,NA,NA,NA,NA
 "k141_14098_length_43283_cov_360.9599","Bacteria","Pseudomonadota","Gammaproteobacteria","Pseudomonadales","Moraxellaceae","Acinetobacter","Acinetobacter pittii",NA
@@ -1619,8 +1509,6 @@ contig_name,Kingdom,Phylum,Class,Order,Family,Genus,Species,Strain
 "k141_25605_length_5211_cov_5.0000","Bacteria","Pseudomonadota","Gammaproteobacteria",NA,NA,NA,NA,NA
 "k141_170495_length_4365_cov_1319.1037","Bacteria","Pseudomonadota","Gammaproteobacteria","Pseudomonadales","Moraxellaceae","Acinetobacter",NA,NA
 "k141_139073_length_4279_cov_503.6261","Bacteria",NA,NA,NA,NA,NA,NA,NA
-"k141_251833_length_1960_cov_540.9703",NA,NA,NA,NA,NA,NA,NA,NA
-"k141_94105_length_1885_cov_459.6577",NA,NA,NA,NA,NA,NA,NA,NA
 "k141_299428_length_620031_cov_47.0381","Bacteria","Bacteroidota","Bacteroidia","Flavobacteriales","Weeksellaceae","Chryseobacterium","Chryseobacterium aureum",NA
 "k141_208177_length_311788_cov_50.4699","Bacteria","Bacteroidota","Bacteroidia","Flavobacteriales","Weeksellaceae","Chryseobacterium","Chryseobacterium aureum",NA
 "k141_49547_length_116242_cov_18.9204","Bacteria","Bacteroidota","Bacteroidia","Flavobacteriales","Weeksellaceae","Chryseobacterium","Chryseobacterium sp034047335",NA
@@ -1652,7 +1540,6 @@ contig_name,Kingdom,Phylum,Class,Order,Family,Genus,Species,Strain
 "k141_9896_length_3988_cov_268.0556","Bacteria","Pseudomonadota","Gammaproteobacteria","Pseudomonadales","Moraxellaceae","Acinetobacter","Acinetobacter nosocomialis",NA
 "k141_70548_length_3868_cov_276.1867","Bacteria","Pseudomonadota","Gammaproteobacteria","Pseudomonadales","Moraxellaceae","Acinetobacter",NA,NA
 "k141_148459_length_2932_cov_252.1731","Bacteria","Pseudomonadota","Gammaproteobacteria","Pseudomonadales","Moraxellaceae","Acinetobacter",NA,NA
-"k141_91610_length_1176_cov_261.0000",NA,NA,NA,NA,NA,NA,NA,NA
 "k141_165153_length_542967_cov_140.5999","Bacteria","Pseudomonadota","Gammaproteobacteria","Xanthomonadales","Xanthomonadaceae","Stenotrophomonas","Stenotrophomonas muris",NA
 "k141_171858_length_358272_cov_21.3962","Bacteria","Bacteroidota","Bacteroidia","Flavobacteriales","Weeksellaceae","Epilithonimonas","Epilithonimonas vandammei",NA
 "k141_105740_length_352822_cov_158.9433","Bacteria","Pseudomonadota","Gammaproteobacteria","Xanthomonadales","Xanthomonadaceae","Stenotrophomonas","Stenotrophomonas muris",NA
@@ -1679,4 +1566,3 @@ contig_name,Kingdom,Phylum,Class,Order,Family,Genus,Species,Strain
 "k141_133147_length_3796_cov_8.0000","Bacteria",NA,NA,NA,NA,NA,NA,NA
 "k141_115128_length_2946_cov_6.0000","Bacteria","Bacteroidota","Bacteroidia","Flavobacteriales","Weeksellaceae","Chryseobacterium","Chryseobacterium sp039727685",NA
 "k141_100277_length_2494_cov_8.0000","Bacteria","Pseudomonadota","Gammaproteobacteria","Pseudomonadales","Moraxellaceae","Acinetobacter",NA,NA
-"k141_129818_length_1235_cov_4.0000",NA,NA,NA,NA,NA,NA,NA,NA
