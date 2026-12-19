@@ -1,74 +1,70 @@
 # PhyllosphereAMR
 
-## Project Overview
-PhyllosphereAMR is an code repository for the analysis and visualization of antimicrobial resistance (AMR) in phyllosphere. This repository provides scripts for data loading, processing, statistical evaluation, and graphical representation.
+This archive contains the input tables and R scripts for Figs. 1a–e, 2a–j and 4a–d of the phyllosphere AMR study. The 18 plotting scripts directly under `scripts/` read from `data/` and write to `figures/`. The eight original scripts in `scripts/global_mapping/` require additional inputs.
 
-## Repository Structure
+## Run the figures
 
-### 1. `data/`
-This directory contains all the input datasets used in the analysis. Key files include:
-- `AMRcategory_abundance_tpm.csv`: Abundance of AMR categories in TPM.
-- `ARG_abundance_tpm.csv`: Abundance of ARGs in TPM.
-- `ARG_and_MGE_carrying_contig.csv`: Contigs carrying both ARGs and MGEs.
-- `ARG_annotation_results.csv`: Annotation results for ARGs.
-- `MAG_bigtable.csv`: Metadata for metagenome-assembled genomes (MAGs).
-- `Metadata_metagenome.csv`: Metadata for metagenomic samples.
+Extract the archive and open a terminal in the directory containing `data/`, `scripts/` and `figures/`. Keep the directory names unchanged. Run each script in a fresh R session. To regenerate Fig. 1b, run
 
-### 2. `figures/`
-This directory stores all the generated figures from the analysis. Subdirectories include:
-- `Fig2j/`: Contains pie charts for gene cluster proportions.
+```sh
+Rscript --vanilla scripts/Fig1b_beta_diversity.R
+```
 
-### 3. `scripts/`
-This directory contains all the R scripts used for data analysis and visualization. Key scripts include:
-- `Fig1a_resistome_patterns_circular.R`: Generates circular plots for resistome patterns.
-- `Fig2f_heatmap_ARG_carrying_contig.R`: Creates heatmaps for ARG-carrying contigs.
-- `Fig4ab_MAG_kmeans_umap.R`: Performs UMAP and K-means clustering on MAG data.
-- `global_mapping/`: Contains scripts for global mapping and extrapolation analyses.
+To regenerate all panels in a POSIX shell, run
 
-### 4. `global_mapping/`
-This subdirectory includes scripts for predictive modeling and risk analysis:
-- `1_prediction_agri.R`: Predictions for agricultural samples.
-- `4_risk_minibacth_kmeans.R`: Mini-batch K-means clustering for risk analysis.
-- `8_extrapolation_PCA_convex_hull.R`: PCA and convex hull analysis for extrapolation.
+```sh
+mkdir -p figures
+for script in scripts/Fig*.R; do
+  Rscript --vanilla "$script" || exit 1
+done
+```
 
-## Key Features
-- **Data Processing**: Scripts for cleaning and merging datasets.
-- **Visualization**: Heatmaps, chord diagrams, pie charts, and UMAP plots.
-- **Statistical Analysis**: Kruskal-Wallis tests, clustering, and dimensionality reduction.
+The scripts overwrite their corresponding PDFs. The output directory can be empty. If it has been deleted, recreate it before running a Fig. 2 script individually.
 
-## How to Use
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/ShuleCai/PhyllosphereAMR.git
-   ```
-2. Navigate to the project directory:
-   ```bash
-   cd PhyllosphereAMR
-   ```
-3. Install required R packages (e.g., `dplyr`, `ggplot2`, `ComplexHeatmap`).
-4. Run the scripts in the `scripts/` directory to reproduce the analyses.
+| Panels | Scripts | Output |
+| --- | ---: | --- |
+| Fig. 1a–e | 5 | 5 PDFs |
+| Fig. 2a–i | 9 | 9 PDFs |
+| Fig. 2j | 1 | 10 gene-cluster PDFs in `figures/Fig2j/` |
+| Fig. 4a–d | 3 | 4 PDFs, including two from `Fig4ab_MAG_kmeans_umap.R` |
 
-## Dependencies
-The project relies on the following R packages:
-- `dplyr`
-- `ggplot2`
-- `ComplexHeatmap`
-- `circlize`
-- `tidyr`
-- `umap`
-- `cluster`
-- `ggpubr`
-- `agricolae`
+## Global mapping
 
-## Outputs
-The analysis generates:
-- Heatmaps for ARG and MGE abundance.
-- Chord diagrams for ARG-MGE co-occurrence.
-- Pie charts for gene cluster proportions.
-- UMAP and clustering visualizations.
+The original modelling and mapping scripts are included in `scripts/global_mapping/`. The plotting commands above skip this directory. These scripts depend on external data, software and intermediate R objects. Replace the `/path/to/` placeholders before using them in the original analysis environment.
+
+| Scripts | Additional requirements include |
+| --- | --- |
+| 1 and 2 | H2O model objects, AutoML results, selected predictor tables and response data for each habitat |
+| 3 and 6 | The gridded prediction and uncertainty table, loaded as `final_result` |
+| 4 | `Final_1_risk_abun_pred_mean_sd.csv`, clustering packages and geographic layers |
+| 5 | The classified grid, loaded as `final_result_risk` |
+| 7 | Training features, `res_extract_imputed`, `tif_stack_crop` and `xy_both_filtered2` |
+| 8 | The `res_bands` and `preddf_combined_f` objects from script 7, FactoMineR and geometry |
+
+## Plotting dependencies
+
+The scripts were tested with R 4.2.1 on macOS. Install the required packages in an R session if they are missing. ComplexHeatmap is distributed through Bioconductor.
+
+```r
+packages <- c("agricolae", "circlize", "dplyr", "extrafont", "GGally", "ggplot2",
+              "ggpubr", "ggraph", "ggthemes", "hash", "igraph", "metacoder",
+              "reshape2", "stringr", "tibble", "tidyr", "treemap", "umap",
+              "vegan", "viridis", "BiocManager")
+missing <- setdiff(packages, rownames(installed.packages()))
+if (length(missing)) install.packages(missing)
+if (!requireNamespace("ComplexHeatmap", quietly = TRUE))
+  BiocManager::install("ComplexHeatmap")
+```
+
+Several Fig. 2 scripts use the `ArialMT` PDF font. Check its availability with `"ArialMT" %in% names(grDevices::pdfFonts())`. The test environment used ggplot2 3.5.2, vegan 2.6-4, metacoder 0.3.7, igraph 1.3.5, circlize 0.4.17, ComplexHeatmap 2.25.2 and umap 0.2.10.0.
+
+## Data and reproducibility
+
+- The 687 metagenomes use matching sample IDs in the metadata and abundance matrices. SRA accessions are retained.
+- Fig. 1b uses Bray–Curtis dissimilarities for 669 samples with nonzero abundance across 100 ARG subtypes. The two axes explain 30.4% and 14.1%. PERMANOVA uses 9,999 permutations. Marginal boxplots use the same sample coordinates as the scatter plot. Figs. 1d and 1e retain all 687 samples.
+- Fig. 2 uses the scripts and reference PDFs from [commit 6e6f851](https://github.com/ShuleCai/PhyllosphereAMR/commit/6e6f851de424d337d6d6a3f16ff93170aa147080). The heat-tree layout in Fig. 2e can vary across environments. Automatic colours in Figs. 2h and 2i can vary between runs.
+- Fig. 4 uses the cluster assignments supplied in `data/MAG_bigtable_w_Clusters.csv`.
 
 ## License
-This project is licensed under the MIT License. See the `LICENSE` file for details.
 
-## Acknowledgments
-Special thanks to all contributors and collaborators who made this project possible.
+See [LICENSE](LICENSE) for the MIT License.

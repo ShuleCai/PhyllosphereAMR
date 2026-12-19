@@ -1,29 +1,22 @@
-rm(list=ls()) # Clear the workspace by removing all objects
-
-# Load necessary libraries
+dir.create("figures", showWarnings=FALSE)
 library(vegan)
-library(ape)
-library(ggplot2)
-library(grid)
 library(dplyr)
-library(multcomp)
-library(patchwork)
-library(agricolae)
 
 # Read ARG abundance data and set ARG as row names
 ARG_abun <- read.csv("./data/ARG_abundance_tpm.csv") %>% tibble::column_to_rownames("ARG")
 
 # Read metadata for metagenome samples
 bigtable <- read.csv("./data/Metadata_metagenome.csv")
+stopifnot(!anyDuplicated(bigtable$Sample), setequal(colnames(ARG_abun), bigtable$Sample))
 
-# Filter ARG abundance data to remove rows with zero sums
+# Exclude samples with no detected ARGs before calculating dissimilarities
 ARG_beta <- ARG_abun %>% t %>% data.frame() %>% filter(rowSums(.) > 0)
 
 # Calculate Bray-Curtis dissimilarity matrix
-ARG_dist <- vegdist(ARG_beta, method = "bray", binary = F)
+ARG_dist <- vegdist(ARG_beta, method = "bray", binary = FALSE)
 
 # Perform Principal Coordinates Analysis (PCoA)
-ARG_pcoa <- cmdscale(ARG_dist, k=2, eig=T)
+ARG_pcoa <- cmdscale(ARG_dist, k=2, eig=TRUE)
 
 # Convert PCoA results to a data frame
 ARG_pcoa_points <- as.data.frame(ARG_pcoa$points)
@@ -35,134 +28,128 @@ eig_percent <- round(ARG_pcoa$eig/sum_eig*100,1)
 # Rename PCoA axes
 colnames(ARG_pcoa_points) <- paste0("PCoA", 1:2)
 
+# Match the published axis orientation. Eigenvector signs can differ across R builds.
+if (ARG_pcoa_points["Sample0001", "PCoA1"] > 0) ARG_pcoa_points$PCoA1 <- -ARG_pcoa_points$PCoA1
+if (ARG_pcoa_points["Sample0001", "PCoA2"] < 0) ARG_pcoa_points$PCoA2 <- -ARG_pcoa_points$PCoA2
+
 # Merge PCoA results with metadata
 ARG_pcoa_result <- ARG_pcoa_points %>% mutate(Sample = rownames(.)) %>% left_join(bigtable, by = "Sample")
 
 # Perform PERMANOVA to test differences between groups
-set.seed(2)
-ARG.div <- adonis2(ARG_beta ~ Agricultural, data = ARG_pcoa_result, permutations = 999, method="bray")
+set.seed(20261114)
+ARG.div <- adonis2(ARG_beta ~ Agricultural, data = ARG_pcoa_result, permutations = 9999, method="bray")
 print(ARG.div)
 
-# Format PERMANOVA results for display
-ARG.div_adonis <- paste0("adonis R2: ",round(ARG.div$R2[1],2), "; P-value: ", ARG.div$`Pr(>F)`)
-print(ARG.div_adonis)
+pc <- ARG_pcoa_result %>% mutate(Group = Agricultural)
+lev <- c('Agricultural','Non-agricultural')
+pc$Group <- factor(pc$Group,levels=lev)
+group_fill <- c(Agricultural = "#B2182B", `Non-agricultural` = "#E69F00")
+test <- function(df, col) {
+  w <- wilcox.test(df[df$Group == lev[1], col], df[df$Group == lev[2], col], exact = FALSE, correct = TRUE,
+    alternative = "two.sided")
+  data.frame(metric = col, p = w$p.value, test = "two-sided Wilcoxon rank-sum, asymptotic with continuity correction")
+}
+tests <- rbind(test(pc, "PCoA1"), test(pc, "PCoA2"))
+stats <- function(v) {
+  q <- quantile(v, c(0.25, 0.5, 0.75), type = 7)
+  iq <- q[3] - q[1]
+  wh <- range(v[v >= q[1] - 1.5 * iq & v <= q[3] + 1.5 * iq])
+  list(q = q, wh = wh, out = v[v < wh[1] | v > wh[2]])
+}
+letters_for <- function(df, col) {
+  p <- tests$p[tests$metric == col]
+  med <- tapply(df[[col]], df$Group, median)
+  if (p >= 0.05)
+    return(setNames(c("a", "a"), lev))
+  setNames(ifelse(med == max(med), "a", "b"), names(med))
+}
+# Draw boxplots explicitly using ggplot2's type-7 quartile definition.
+vbox <- function(v, x, fill, edge, width = 0.62, alpha = 0.5, lwd = 1.25, outliers = FALSE) {
+  s <- stats(v)
+  segments(x, s$wh[1], x, s$wh[2], col = edge, lwd = lwd)
+  rect(x - width/2, s$q[1], x + width/2, s$q[3], col = adjustcolor(fill, alpha.f = alpha), border = edge,
+    lwd = lwd)
+  segments(x - width/2, s$q[2], x + width/2, s$q[2], col = edge, lwd = lwd * 2)
+  if (outliers && length(s$out))
+    points(rep(x, length(s$out)), s$out, pch = 16, cex = 0.37, col = edge)
+}
+hbox <- function(v, y, fill, edge, width = 0.64, lwd = 0.65) {
+  s <- stats(v)
+  segments(s$wh[1], y, s$wh[2], y, col = edge, lwd = lwd)
+  rect(s$q[1], y - width/2, s$q[3], y + width/2, col = fill, border = edge, lwd = lwd)
+  segments(s$q[2], y - width/2, s$q[2], y + width/2, col = edge, lwd = 2 * lwd)
+  if (length(s$out))
+    points(s$out, rep(y, length(s$out)), pch = 16, cex = 0.37, col = edge)
+}
 
-# Define color palette for groups
-cbbPalette <- c("#B2182B","#E69F00","#56B4E9","#009E73","#F0E442","#0072B2","#D55E00","#CC79A7","#CC6666","#9999CC","#66CC99","#99999", "#ADD1E5")
-
-# Group samples by agricultural type and filter out unwanted groups
-group_name="Agricultural"
-ARG_pcoa_result_g <- ARG_pcoa_result %>% mutate(Group = factor(get(group_name))) %>% filter(Group != "WholeLeaf")
-
-# Calculate maximum values for PCoA axes for each group
-yd1 <- ARG_pcoa_result_g %>% group_by(Group) %>% summarise(Max = max(PCoA1))
-yd2 <- ARG_pcoa_result_g %>% group_by(Group) %>% summarise(Max = max(PCoA2))
-yd1$Max <- yd1$Max + max(yd1$Max)*0.1
-yd2$Max <- yd2$Max + max(yd2$Max)*0.1
-
-# Perform ANOVA and Tukey's HSD test for PCoA1
-fit1 <- aov(PCoA1~Group,data = ARG_pcoa_result_g)
-tuk1<-glht(fit1, linfct=mcp(Group="Tukey"))
-res1 <- cld(tuk1,alpha=0.05, decreasing = T)
-
-# Perform ANOVA and Tukey's HSD test for PCoA2
-fit2 <- aov(PCoA2~Group,data = ARG_pcoa_result_g)
-tuk2<-glht(fit2,linfct=mcp(Group="Tukey"))
-res2 <- cld(tuk2,alpha=0.05, decreasing = T)
-
-# Perform LSD test for PCoA axes
-lsd1 = LSD.test(fit1, "Group", p.adj="BH")
-lsd2 = LSD.test(fit2, "Group", p.adj="BH")
-
-# Create a data frame for annotation text in plots
-test <- data.frame(PCoA1 = res1$mcletters$Letters,PCoA2 = res2$mcletters$Letters,
-                   yd1 = yd1$Max,yd2 = yd2$Max,Group = yd1$Group) %>% 
-  left_join(lsd2$groups %>% dplyr::select(PCoA_BH2 = groups) %>% mutate(Group=rownames(.)), by="Group") %>% 
-  left_join(lsd1$groups %>% dplyr::select(PCoA_BH1 = groups) %>% mutate(Group=rownames(.)), by="Group")
-
-# Create boxplot for PCoA1
-p1 <- ggplot(ARG_pcoa_result_g,aes(Group, PCoA1)) +
-  geom_boxplot(aes(fill = Group)) +
-  geom_text(data = test,aes(x = Group,y = yd1,label = PCoA_BH1),
-            size = 5,color = "black",fontface = "bold") +
-  coord_flip() +
-  scale_fill_manual(values=cbbPalette) +
-  theme_bw()+
-  theme(axis.ticks.length = unit(0.4,"lines"), 
-        axis.ticks = element_line(color='black'),
-        axis.line = element_line(colour = "black"), 
-        axis.title.x=element_blank(),
-        axis.title.y=element_blank(),
-        axis.text.y=element_text(colour='black',size=10),
-        axis.text.x=element_blank(),
-        legend.position = "none")
-
-# Create boxplot for PCoA2
-p3 <- ggplot(ARG_pcoa_result_g,aes(Group,PCoA2)) +
-  geom_boxplot(aes(fill = Group)) +
-  geom_text(data = test,aes(x = Group,y = yd2,label = PCoA_BH2),
-            size = 5,color = "black",fontface = "bold") +
-  scale_fill_manual(values=cbbPalette) +
-  theme_bw()+
-  theme(axis.ticks.length = unit(0.4,"lines"), 
-        axis.ticks = element_line(color='black'),
-        axis.line = element_line(colour = "black"), 
-        axis.title.x=element_blank(),
-        axis.title.y=element_blank(),
-        axis.text.x=element_text(colour='black',size=10,angle = 45,
-                                 vjust = 1,hjust = 1),
-        axis.text.y=element_blank(),
-        legend.position = "none")
-
-# Create scatter plot for PCoA1 vs PCoA2
-p2 <- ggplot(ARG_pcoa_result_g, aes(PCoA1, PCoA2)) +
-  geom_point(aes(fill=Group),size=4,pch=21, alpha=0.9)+
-  scale_fill_manual(values=cbbPalette,name = "Group")+
-  labs(x = paste("PCoA 1 (", eig_percent[1], "%)", sep=""),
-       y = paste("PCoA 2 (", eig_percent[2], "%)", sep="")) +
-  xlim(ggplot_build(p1)$layout$panel_scales_y[[1]]$range$range) +
-  ylim(ggplot_build(p3)$layout$panel_scales_y[[1]]$range$range) +
-  theme(text=element_text(size=10))+
-  geom_vline(aes(xintercept = 0),linetype="dotted")+
-  geom_hline(aes(yintercept = 0),linetype="dotted")+
-  theme(panel.background = element_rect(fill='white', colour='black'),
-        panel.grid=element_blank(), 
-        axis.title = element_text(color='black',size=12),
-        axis.ticks.length = unit(0.4,"lines"), axis.ticks = element_line(color='black'),
-        axis.line = element_line(colour = "black"), 
-        axis.title.x=element_text(colour='black', size=12,vjust = 7, face="bold"),
-        axis.title.y=element_text(colour='black', size=12,vjust = -2, face="bold"),
-        axis.text=element_text(colour='black',size=10),
-        legend.title=element_text(size = 10,face = "bold"),
-        legend.text=element_text(size=10),
-        legend.key=element_blank(),
-        legend.position = c(0.63,0.15),
-        legend.background = element_rect(colour = "black"),
-        # legend.key.height=unit(1,"cm")
-  ) +
-  guides(fill = guide_legend(ncol = 1))
-
-# Perform PERMANOVA for the combined plot
-otu.adonis=adonis2(ARG_dist~Group,data = ARG_pcoa_result_g,distance = "bray")
-
-# Create a plot for PERMANOVA results
-p4 <- ggplot() +
-  geom_text(aes(x = -0.5,y = 0.6,label = paste("PERMANOVA:",  "\nR2 = ",round(otu.adonis[[3]][1],3),  "\np-value < ",otu.adonis[[5]][1],sep = "")),
-            size = 3) +
-  theme_bw() +
-  xlab("") + ylab("") +
-  theme(panel.grid=element_blank(), 
-        axis.title = element_blank(),
-        axis.line = element_blank(),
-        axis.ticks = element_blank(),
-        axis.text = element_blank())
-
-# Combine all plots into a single layout
-p5 <- p1 + p4 + p2 + p3 + 
-  plot_layout(heights = c(1,4),widths = c(4,1),ncol = 2,nrow = 2)
-
-# Display the combined plot
-p5
-
-# Save the combined plot as a PDF file
-ggsave(p5, filename = "./figures/Fig1b.pdf")
+# Use the printed panel dimensions in points. Both marginal plots use the
+# same coordinate limits as the scatter plot.
+page <- c(136, 127)
+pdf("figures/Fig1b.pdf", width=page[1]/72, height=page[2]/72, pointsize=8,
+    family="Helvetica", bg="transparent")
+par(mar=rep(0,4), oma=rep(0,4), lend="butt", xpd=NA)
+plot.new()
+plot.window(c(0,page[1]),c(0,page[2]),xaxs="i",yaxs="i")
+text(5,113,"b",cex=1.5)
+newplot <- function(fig,xlim,ylim) {
+  par(fig=fig/rep(page,each=2), new=TRUE, mar=rep(0,4), xaxs="i", yaxs="i", xpd=FALSE)
+  plot.new()
+  plot.window(xlim=xlim,ylim=ylim)
+}
+# The zero lines and tick spacing match the revised Fig. 1b.
+xl <- (c(18.590,107.674)-61.1936)/80.25124
+yl <- (c(14.217,98.650)-50.6955)/90.60339
+xa <- seq(-.5,.5,.25)
+ya <- seq(-.25,.5,.25)
+stopifnot(all(pc$PCoA1 >= xl[1] & pc$PCoA1 <= xl[2]),
+          all(pc$PCoA2 >= yl[1] & pc$PCoA2 <= yl[2]))
+edge <- "#303030"
+grid_col <- "#EBEBEB"
+# Top marginal boxplot
+newplot(c(18.590,107.674,103.233,124.340),xl,c(.4,2.6))
+abline(v=seq(-.375,.375,.25),col=grid_col,lwd=.19)
+abline(v=xa,h=1:2,col=grid_col,lwd=.39)
+la <- letters_for(pc,"PCoA1")
+for(i in 1:2) {
+  v <- pc$PCoA1[pc$Group==lev[i]]
+  hbox(v,i,group_fill[i],edge,width=.75,lwd=.39)
+  text(max(v)+.06,i,la[lev[i]],cex=.52)
+}
+box(lwd=.5)
+axis(1,at=xa,labels=FALSE,tck=-.07,lwd=.5)
+# Scatter plot, with the original 2.533 pt marker diameter and 0.195 pt stroke
+newplot(c(18.590,107.674,14.217,98.650),xl,yl)
+radius_in <- 2.533 / (2 * 72)
+symbols(pc$PCoA1,pc$PCoA2,circles=rep(1,nrow(pc)),inches=radius_in,
+        bg=adjustcolor(group_fill[pc$Group],alpha.f=.902),fg="#000000E6",lwd=.26,add=TRUE)
+abline(h=0,v=0,lty="13",lwd=.39)
+box(lwd=.5)
+axis(1,at=xa,labels=FALSE,tck=-.015,lwd=.5)
+axis(2,at=ya,labels=FALSE,tck=-.015,lwd=.5)
+par(xpd=NA)
+text(xa,yl[1]-.045,ifelse(xa==0,"0",sprintf("%.2f",xa)),cex=.52)
+text(xl[1]-.019,ya,sprintf("%.2f",ya),adj=c(1,.5),cex=.52)
+text(mean(xl),yl[1]-.113,sprintf("PCoA 1 (%.1f%%)",eig_percent[1]),cex=.59)
+text(xl[1]-.162,mean(yl),sprintf("PCoA 2 (%.1f%%)",eig_percent[2]),srt=90,cex=.59)
+pval <- ARG.div[["Pr(>F)"]][1]
+ptext <- if(pval < .001) "p < 0.001" else paste("p =",format(pval,digits=3))
+text(xl[1]+.028,yl[2]-.049,sprintf("R\u00b2 = %.2f",ARG.div$R2[1]),adj=c(0,.5),cex=.52)
+text(xl[1]+.028,yl[2]-.109,ptext,adj=c(0,.5),cex=.52)
+rect(-.124,-.352,.332,-.227,border="black",col="white",lwd=.14)
+ly <- c(-.264,-.321)
+symbols(rep(-.09,2),ly,circles=c(1,1),inches=radius_in,fg=NA,
+        bg=adjustcolor(group_fill,alpha.f=.902),add=TRUE)
+text(-.06,ly,lev,adj=c(0,.5),cex=.52)
+# Right marginal boxplot
+newplot(c(112.254,134.526,14.217,98.650),c(.4,2.6),yl)
+abline(h=seq(-.375,.375,.25),col=grid_col,lwd=.19)
+abline(v=1:2,h=ya,col=grid_col,lwd=.39)
+la <- letters_for(pc,"PCoA2")
+for(i in 1:2) {
+  v <- pc$PCoA2[pc$Group==lev[i]]
+  vbox(v,i,group_fill[i],edge,width=.75,alpha=1,lwd=.39,outliers=TRUE)
+  text(i,max(v)+.041,la[lev[i]],cex=.52)
+}
+box(lwd=.5)
+axis(2,at=ya,labels=FALSE,tck=-.07,lwd=.5)
+dev.off()

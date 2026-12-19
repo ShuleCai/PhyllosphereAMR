@@ -1,3 +1,5 @@
+if (!interactive()) options(device = function(...) grDevices::pdf(NULL))
+dir.create("figures", showWarnings=FALSE)
 # Clear the workspace by removing all objects
 rm(list=ls())
 
@@ -19,7 +21,7 @@ bigtable <- read.csv("./data/Metadata_metagenome.csv")
 ARG_abun_normalized <- ARG_type %>% select_if(~sum(.)!=0) %>% mutate(across(everything(), ~ ./sum(.)))
 
 # Filter and arrange metadata to match normalized ARG abundance data
-bigtable_s <- bigtable %>% filter(Sample %in% names(ARG_abun_normalized)) %>% 
+bigtable_s <- bigtable %>% filter(Sample %in% names(ARG_abun_normalized)) %>%
   arrange(match(Sample, names(ARG_abun_normalized))) %>% mutate(Group = Agricultural)
 
 # Select top 9 ARG categories based on mean abundance
@@ -30,7 +32,7 @@ names_diff <- setdiff(rownames(ARG_abun_normalized), names_top)
 class_df <- rbind(ARG_abun_normalized[names_top, ], Others = apply(ARG_abun_normalized[names_top, ], 2, function(x){1 - sum(x)}))
 
 # Define color palette for the plot
-values <- rev(c("#B2182B","#E69F00","#56B4E9","#009E73","#F0E442","#0072B2","#D55E00","#CC6666","#9999CC","#66CC99", "#ADD1E5"))
+values <- c(multidrug='#E69F00',bacitracin='#56B4E9',vancomycin='#F0E442',tetracycline='#0072B2',MLS='#D55E00',aminoglycoside='#CC6666',`beta-lactam`='#9999CC',sulfonamide='#ADD1E5',quinolone='#999999',rifamycin='#888888',Others='#009E73')
 
 # Add group information to the metadata
 df_w_type <- bigtable_s %>% mutate(Type = Agricultural)
@@ -57,21 +59,20 @@ class.gg.group <- class.gg %>% merge(df_w_type, by.x = "SampleID", by.y = "Sampl
 
 # Create a stacked bar plot for ARG categories
 ggplot(class.gg.group %>% dplyr::rename(`ARG category` = ClassID), aes(Type, 100 * Abundance, fill = `ARG category`)) +
-  geom_bar(stat = "summary_bin", fun = mean, position = 'stack', 
-           width = 0.5, size = 0.3, color = "black",
+  geom_bar(stat = "summary", fun = mean, position = 'stack',
+           width = 0.5, linewidth = 0.3, color = "black",
            show.legend = TRUE) +
   scale_y_continuous(expand = c(0,0))+
   labs(x = '', y = 'Relative abundance (%)')+
-  scale_fill_manual(values = values) +
+  scale_fill_manual(values = values, guide = guide_legend(reverse=TRUE, ncol=3)) +
   theme(
-    panel.grid = element_blank(),
+    legend.position="bottom", panel.grid = element_blank(),
     panel.background = element_rect(color = 'black', fill = 'transparent'),
     strip.text = element_text(size = 10),
     axis.text.y = element_text(size = 9),
-    axis.text.x = element_text(size = 9, angle = 45, hjust = 1),
+    axis.text.x = element_text(size = 9, angle = 0, hjust = 0.5),
     legend.text = element_text(size = 10),
     legend.title = element_text(size = 10))
 
 # Save the plot as a PDF file
-ggsave("./figures/Fig1c.pdf", width = 4, height = 4)
-
+ggsave("./figures/Fig1c.pdf", width = 5, height = 5)
