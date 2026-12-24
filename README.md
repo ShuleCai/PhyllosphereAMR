@@ -1,6 +1,6 @@
 # PhyllosphereAMR
 
-This archive contains the input tables and R scripts for Figs. 1a–e, 2a–j and 4a–d of the phyllosphere AMR study. The 18 plotting scripts directly under `scripts/` read from `data/` and write to `figures/`. The eight original scripts in `scripts/global_mapping/` require additional inputs.
+This archive contains the input tables and R scripts for Figs. 1a–e, 2a–j and 4a–d of the phyllosphere AMR study. The 18 main-figure scripts directly under `scripts/` read from `data/` and write to `figures/`. The eight original scripts in `scripts/global_mapping/` require additional inputs.
 
 ## Run the figures
 
@@ -63,7 +63,8 @@ Several Fig. 2 scripts use the `ArialMT` PDF font. Check its availability with `
 - The 687 metagenomes use matching sample IDs in the metadata and abundance matrices. SRA accessions are retained.
 - Fig. 1b uses Bray–Curtis dissimilarities for 669 samples with nonzero abundance across 100 ARG subtypes. The two axes explain 30.4% and 14.1%. PERMANOVA uses 9,999 permutations. Marginal boxplots use the same sample coordinates as the scatter plot. Figs. 1d and 1e retain all 687 samples.
 - Fig. 2 uses the scripts and reference PDFs from [commit 6e6f851](https://github.com/ShuleCai/PhyllosphereAMR/commit/6e6f851de424d337d6d6a3f16ff93170aa147080). The heat-tree layout in Fig. 2e can vary across environments. Automatic colours in Figs. 2h and 2i can vary between runs.
-- Fig. 4 uses the cluster assignments supplied in `data/MAG_bigtable_w_Clusters.csv`.
+- Fig. 4a,b reproduce the archived clusters from `data/MAG_bigtable.csv`. Fig. 4c,d use the matching labels in `data/MAG_bigtable_w_Clusters.csv`.
+- For Supplementary Fig. 8 and Supplementary Table 9, run `Rscript --vanilla scripts/Supplementary_Fig_8.R` with the R package `cluster`. Each seed from 1 to 10,000 is set once before fitting k = 3 through 12 in order, with one random start per fit. The PDF, individual scores and summary tables are written to `figures/`.
 
 ## License
 
