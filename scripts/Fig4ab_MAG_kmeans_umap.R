@@ -15,7 +15,6 @@ selected_data <- origin_data_s %>%
   dplyr::select(ARG_count, MGE_count, VFG_count)
 
 # Reconstruct the archived Fig. 4 partition. The original clustering seed is unknown.
-# Supplementary Table 9 compares separate fits with 25 starts per k.
 set.seed(20261222, kind = "Mersenne-Twister", sample.kind = "Rejection")
 fit <- stats::kmeans(selected_data, centers = 3, nstart = 1, algorithm = "Hartigan-Wong")
 origin_data_s$Cluster <- paste("Class", LETTERS[fit$cluster])
