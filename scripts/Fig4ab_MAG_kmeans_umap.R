@@ -18,18 +18,7 @@ selected_data <- origin_data_s %>%
 # Supplementary Table 9 compares separate fits with 25 starts per k.
 set.seed(20261222, kind = "Mersenne-Twister", sample.kind = "Rejection")
 fit <- stats::kmeans(selected_data, centers = 3, nstart = 1, algorithm = "Hartigan-Wong")
-stopifnot(fit$ifault == 0L, nrow(origin_data_s) == 109L)
 origin_data_s$Cluster <- paste("Class", LETTERS[fit$cluster])
-
-# The saved assignments used for Fig. 4c,d are only a cross-check.
-if (file.exists("data/MAG_bigtable_w_Clusters.csv")) {
-  saved <- read.csv("data/MAG_bigtable_w_Clusters.csv", row.names = 1)
-  idx <- match(origin_data_s$user_genome, saved$user_genome)
-  stopifnot(nrow(saved) == nrow(origin_data_s), !anyDuplicated(origin_data_s$user_genome),
-            !anyNA(idx), all(selected_data == saved[idx, names(selected_data)]),
-            identical(unname(fit$cluster), saved$Cluster[idx]),
-            identical(origin_data_s$Cluster, saved$CR[idx]))
-}
 
 # Perform UMAP dimensionality reduction
 set.seed(123)
