@@ -22,9 +22,17 @@ long_data <- tidyr::gather(selected_data, key = "variable", value = "value", -Cl
 
 # Define a function to draw violin plots with significance annotations
 draw_violin_plot <- function(data_subset, var_name) {
-  # Perform Kruskal-Wallis test and calculate significance groups
-  kruskal_result <- kruskal(data_subset$value, data_subset$Cluster, group = TRUE)
-  groups <- kruskal_result$groups
+  # Pairwise two-sided Wilcoxon rank-sum tests
+  cluster <- factor(data_subset$Cluster)
+  tests <- pairwise.wilcox.test(data_subset$value, cluster, alternative = "two.sided",
+                                exact = FALSE, p.adjust.method = "none")
+
+  # Supply symmetric P values and order the letters by mean rank.
+  p_values <- diag(nlevels(cluster))
+  p_values[lower.tri(p_values)] <- tests$p.value[lower.tri(tests$p.value, diag = TRUE)]
+  p_values[upper.tri(p_values)] <- t(p_values)[upper.tri(p_values)]
+  mean_ranks <- tapply(rank(data_subset$value), cluster, mean)
+  groups <- orderPvalue(levels(cluster), as.numeric(mean_ranks), 0.05, p_values, FALSE)
   groups$Cluster <- rownames(groups)
   groups$Cluster <- as.factor(groups$Cluster)
 
